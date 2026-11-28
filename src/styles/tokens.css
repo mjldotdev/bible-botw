@@ -1,0 +1,69 @@
+:root {
+  /* Luminous Relic Cartography — OKLCH with high-contrast hex fallbacks */
+  --slate-abyss: #0c1116;
+  --slate-sea: #0f171f;
+  --slate-land: #192228;
+  --slate-land-elevated: #222e35;
+  --slate-panel: #121920;
+  --slate-panel-alpha: rgba(16, 23, 30, 0.92);
+  --slate-raised: #1b252e;
+  --slate-hover: #24313d;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(239, 230, 213, 0.12);
+  --border-active: rgba(77, 225, 255, 0.55);
+  --border-amber: rgba(240, 179, 66, 0.52);
+
+  /* Parchment-Tinted Ink Ramp (WCAG AA >= 4.5:1 on --slate-panel) */
+  --ink-parchment: #f0e7d6;
+  --ink-sand: #cabfa7;
+  --ink-muted: #98a6b0;
+
+  /* Semantic Relic Accents */
+  --cyan-relic: #4de1ff;
+  --cyan-soft: rgba(77, 225, 255, 0.14);
+  --amber-covenant: #f0b342;
+  --amber-soft: rgba(240, 179, 66, 0.14);
+  --emerald-path: #4df296;
+  --emerald-soft: rgba(77, 242, 150, 0.14);
+  --crimson-trial: #f06c5b;
+  --crimson-soft: rgba(240, 108, 91, 0.16);
+  --modern-border: #8ecae6;
+
+  /* Typography */
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'EB Garamond', Georgia, serif;
+  --font-ui: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-hebrew: 'Frank Ruhl Libre', 'SBL Hebrew', serif;
+  --font-greek: 'Gentium Plus', 'SBL Greek', serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  /* Spacing Rhythm (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii & Elevation */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-panel: 0 18px 42px rgba(4, 8, 12, 0.56);
+  --shadow-floating: 0 10px 26px rgba(4, 8, 12, 0.44);
+
+  /* Motion */
+  --ease-relic: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 260ms;
+  --dur-slow: 420ms;
+}
