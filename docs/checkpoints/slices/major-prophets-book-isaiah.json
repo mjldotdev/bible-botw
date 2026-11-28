@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-book-isaiah",
+  "division": "major-prophets",
+  "label": "Book: Isaiah",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:00:59.502Z",
+  "durationSeconds": 189.8,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Book & Name: PASS (`[23] Isaiah`, `יְשַׁעְיָהוּ` / `Yešaʿyāhû` = \"YHWH is salvation\").\n- Geography & Route: PASS (`Jerusalem (Upper Pool & Temple)` fits Isa 6:1; 7:3; 36:2; `31.78N,35.226E` accurately marks Jerusalem's NW Old City between the Upper Pool area and Temple Mount).\n- Hebrew Spelling (Isa 53:5): PASS (matches BHS/WLC, including defective `מִפְּשָׁעֵנוּ`, `מֵעֲוֺנֹתֵינוּ`, `וּבַחֲבֻרָתוֹ`, and `נִרְפָּא־לָנוּ׃`).\n- Key Transliterations: PASS (`meḥōlāl`, `šelômēnû`, `ḥăḇurāṯô`).\n- ESV Wording: PASS (exact ESV text and punctuation).",
+  "error": ""
+}

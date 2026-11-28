@@ -2,7 +2,7 @@
 
 - **Verifier Model:** `gemini-4-carbon-high` (Gemini 4 Carbon High)
 - **Verified Slices:** 2
-- **Updated:** 2026-11-28T09:37:20.961Z
+- **Updated:** 2026-11-28T10:22:02.065Z
 
 ## Regional Towers (1-4) (`00a-towers-east`)
 - **Status:** `PASS` (90.3s)

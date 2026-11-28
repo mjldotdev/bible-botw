@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-path-daniel-exile",
+  "division": "major-prophets",
+  "label": "Hero Path: Daniel & The Exile-Return",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:17:00.858Z",
+  "durationSeconds": 117.9,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew (דָּנִיֵּאל): PASS\n- ESV Wording: Change `Susa (Shushan)` to `Susa` (`Susa the citadel`, Dan 8:2, Neh 1:1; ESV omits KJV \"Shushan\"). `Riblah`, `Chebar canal` (lowercase *canal*, Ezek 1:1), and `Water Gate` PASS.\n- Stops 1 & 5 (Jerusalem): Coords/route PASS (`538–444 BCE` covers Neh 8:1).\n- Stop 2 (Riblah): Coords/Orontes corridor PASS; use `605–586 BCE` to fix date regression.\n- Stop 3 (Babylon/Chebar): Coords hit Babylon; Chebar/Nippur lies SE (`32.126N,45.231E`).\n- Stop 4 (Susa): Coords PASS; fix dates to `c. 550–445 BCE` (Dan 8:2 was c. 550 BCE; 536 BCE in Dan 10:4 was the Tigris).",
+  "error": ""
+}

@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-book-lamentations",
+  "division": "major-prophets",
+  "label": "Book: Lamentations",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:09:09.291Z",
+  "durationSeconds": 187.5,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew/Transliteration: PASS (`אֵיכָה`/`ʾÊḵāh`, MT Lamentations 3:22–23 pointing, and transliterations `raḥămāyw`, `ḥasḏê YHWH`, `ʾĕmûnāṯeḵā`—including pausal `-ṯeḵā`—are exact).\n- ESV Wording: PASS (Lamentations 3:22–23 text, `LORD` capitalization, and punctuation match ESV verbatim).\n- Geography/Coordinates: Change `31.774N,35.226E` to `31.777N,35.234E` (`@ Ruined Jerusalem (31.777N,35.234E | Old City, Jerusalem)`). At `31.774°N`, the Old City's western wall runs near `35.228°E`, putting `31.774N,35.226E` ~200 m outside the walls in Yemin Moshe/Hinnom Valley rather than inside the Old City/586 BC Jerusalem.",
+  "error": ""
+}

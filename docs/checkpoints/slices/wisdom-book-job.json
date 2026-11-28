@@ -1,0 +1,12 @@
+{
+  "sliceId": "wisdom-book-job",
+  "division": "wisdom",
+  "label": "Book: Job",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:47:34.340Z",
+  "durationSeconds": 103.9,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Canonical Order & Name: PASS (`[18] Job`, `אִיּוֹב` / `ʾIyyôḇ`, accurate traditional/scholarly etymologies).\n- Hebrew Text (Job 19:25): PASS (exact MT consonants, vocalization, dageshim, pausal `חָי`, maqqef, and sof pasuq).\n- Key Transliterations: PASS (`gōʾălî`, `ḥāy`, `ʿal-ʿāp̄ār` match SBL academic style).\n- ESV Wording: PASS (verbatim Job 19:25 text, `Redeemer` capitalization, and punctuation).\n- Geography: PASS (`30.15N,36.85E` accurately places the Land of Uz east of Edom near the Southern Jordan / Northern Arabia border, aligning with the primary Edomite/Arabian identification; Hauran/Bashan is the secondary view).",
+  "error": ""
+}

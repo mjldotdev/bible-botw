@@ -1,0 +1,12 @@
+{
+  "sliceId": "wisdom-book-proverbs",
+  "division": "wisdom",
+  "label": "Book: Proverbs",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:51:40.775Z",
+  "durationSeconds": 81.2,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew title & transliteration: PASS (`מִשְׁלֵי` / `Mišlê` accurate)\n- Verse Hebrew (Proverbs 1:7): PASS (consonants, vocalization, dageshim, and pausal `דָּעַת` match MT)\n- Key transliterations: PASS (`yirʾaṯ YHWH`, `rēʾšîṯ`, `ḥoḵmāh` accurate, including qamets qatan in `ḥoḵmāh`)\n- ESV wording: PASS (verbatim match)\n- Geography/coordinates: `@ Jerusalem Royal Court & City Gates (31.776N,35.236E | Jerusalem)` — replace `31.782N,35.224E` (modern West Jerusalem/Russian Compound, ~1.3 km NW outside ancient Jerusalem) with `31.776N,35.236E` (the Ophel Royal Quarter and Iron Age gate complex between the Temple Mount and City of David)",
+  "error": ""
+}

@@ -3,10 +3,10 @@
   "division": "pentateuch",
   "label": "Hero Path: Moses & The Exodus",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T09:28:37.924Z",
-  "durationSeconds": 139.8,
+  "timestamp": "2026-11-28T09:45:50.457Z",
+  "durationSeconds": 66,
   "exitCode": 0,
-  "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Hebrew Spelling (`מֹשֶׁה`): PASS\n- ESV Wording: PASS (`Raamses`, `Rameses`, and `Kadesh-barnea` match ESV).\n- Site Coordinates: PASS\n- Dates (Stops 2, 8): Update Stop 2 to `c. 1486–1446 BCE` and Stop 8 to `c. 1445–1407 BCE` (covers 40th-year return, Num 20:1).\n- Route (Stop 8 -> 9): Direct line crosses Canaan and the Dead Sea; insert `9.Elath & Ezion-geber(29.547N,34.98E,c. 1406 BCE)` (Deut 2:8) before `10.Mount Nebo` for the Edom detour (Num 21:4).",
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Hebrew (`מֹשֶׁה`): PASS (exact Masoretic consonantal text and vowel pointing).\n- ESV Wording: PASS (matches ESV rendering throughout, including `Raamses` in Exod 1:11 vs. `Rameses` in Exod 12:37, and exact hyphenation/casing for `Kadesh-barnea` and `Ezion-geber`).\n- Geographic Coordinates: PASS (accurate coordinates for Qantir/Avaris, Midian, Jebel Musa, northern Suez crossing, Western Sinai route, Tell el-Qudeirat, Tell el-Kheleifeh, and Mount Nebo).\n- Route & Chronology: PASS (faithful narrative sequence from Exod 1 to Deut 34 and internally consistent early-date chronology, c. 1526–1406 BCE).",
   "error": ""
 }

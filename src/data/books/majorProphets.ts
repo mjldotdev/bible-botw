@@ -160,8 +160,8 @@ export const MAJOR_PROPHETS_BOOKS: BibleBookEntry[] = [
     chapters: 5,
     primaryLocation: 'Ruined Jerusalem',
     modernLocation: 'Old City, Jerusalem',
-    lat: 31.774,
-    lon: 35.226,
+    lat: 31.777,
+    lon: 35.234,
     waypointKind: 'trial',
     summary:
       'Five haunting funeral poems sung over Jerusalem’s smoking stones—crafted as intricate Hebrew alphabet acrostics (Aleph to Tav) so grief stays structured rather than dissolving into despair, with steadfast mercy shining at the exact center.',
@@ -302,13 +302,13 @@ export const MAJOR_PROPHETS_BOOKS: BibleBookEntry[] = [
       reference: 'Daniel 7:13–14 (Biblical Aramaic)',
       language: 'aramaic',
       originalText:
-        'וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה ... וְלֵהּ יְהִב שָׁלְטָן וִיקָר וּמַלְכוּ ... שָׁלְטָנֵהּ שָׁלְטָן עָלַם׃',
+        'וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה ... וְלֵהּ יְהִב שָׁלְטָן וִיקָר וּמַלְכוּ ... שָׁלְטָנֵהּ שָׁלְטָן עָלַם ...',
       transliteration:
-        'Waʾărû ʿim-ʿănānê šemayyāʾ keḇar ʾĕnāš ʾāṯēh hăwāh... Welēh yehîḇ šolṭān wîqār ûmalḵû... Šolṭānēh šolṭān ʿālam.',
+        'Waʾărû ʿim-ʿănānê šemayyāʾ kəḇar ʾĕnāš ʾāṯēh hăwāh... Welēh yehîḇ šolṭān wîqār ûmalḵû... Šolṭānēh šolṭān ʿālam...',
       lexemes: [
         {
           original: 'כְּבַר אֱנָשׁ',
-          transliteration: 'keḇar ʾĕnāš',
+          transliteration: 'kəḇar ʾĕnāš',
           literalGloss: 'like a son of man (a truly human one)',
           grammar: 'Aramaic H1247 + H606',
           meaning: 'Contrasted with the ferocious hybrid beasts representing violent empires (vv. 3–7), God’s true king looks genuinely human—yet rides the clouds of heaven (a prerogative of God alone)! This is Jesus’ favorite self-designation in the Gospels.',
@@ -326,7 +326,7 @@ export const MAJOR_PROPHETS_BOOKS: BibleBookEntry[] = [
       historicalContext:
         'Set during Belshazzar’s reign in Babylon (c. 553 BCE); the Aramaic section forms a giant concentric chiasm uniting chapters 2–7 around the theme that heaven rules over proud human empires.',
       esvText:
-        'And behold, with the clouds of heaven there came one like a son of man... And to him was given dominion and glory and a kingdom... His dominion is an everlasting dominion.',
+        '... and behold, with the clouds of heaven there came one like a son of man, ... And to him was given dominion and glory and a kingdom, ... his dominion is an everlasting dominion, ...',
     },
     trial: {
       prompt: 'In what original language is Daniel 7:13–14 (“one like a son of man,” keḇar ʾĕnāš) written?',

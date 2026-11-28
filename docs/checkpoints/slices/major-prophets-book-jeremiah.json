@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-book-jeremiah",
+  "division": "major-prophets",
+  "label": "Book: Jeremiah",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:06:01.745Z",
+  "durationSeconds": 302.2,
+  "exitCode": 3,
+  "status": "ERROR",
+  "output": "",
+  "error": "[agy] print timeout after 5m0s with turn in progress; returning partial output\nerror: print timeout after 5m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 5m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}"
+}

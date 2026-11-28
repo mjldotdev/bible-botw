@@ -99,9 +99,9 @@ export const WISDOM_BOOKS: BibleBookEntry[] = [
       reference: 'Psalm 23:1, 4, 6',
       language: 'hebrew',
       originalText:
-        'יְהוָה רֹעִי לֹא אֶחְסָר׃ ... גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי ... אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי׃',
+        'יְהוָה רֹעִי לֹא אֶחְסָר׃ ... גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי ... אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי וְשַׁבְתִּי בְּבֵית־יְהוָה לְאֹרֶךְ יָמִים׃',
       transliteration:
-        'YHWH rōʿî lōʾ ʾeḥsār... Gam kî-ʾēlēḵ begêʾ ṣalmāweṯ lōʾ-ʾîrāʾ rāʿ, kî-ʾattāh ʿimmāḏî... ʾAḵ ṭôḇ wāḥeseḏ yirdep̄ûnî kol-yemê ḥayyāy.',
+        'YHWH rōʿî lōʾ ʾeḥsār... Gam kî-ʾēlēḵ begêʾ ṣalmāweṯ lōʾ-ʾîrāʾ rāʿ, kî-ʾattāh ʿimmāḏî... ʾAḵ ṭôḇ wāḥeseḏ yirdep̄ûnî kol-yemê ḥayyāy, wešaḇtî beḇêṯ-YHWH leʾōreḵ yāmîm.',
       lexemes: [
         {
           original: 'צַלְמָוֶת',
@@ -130,7 +130,7 @@ export const WISDOM_BOOKS: BibleBookEntry[] = [
       historicalContext:
         'Shaped by the stark geography of the Judean wilderness (Wadi Qelt between Jerusalem and Jericho), where shepherds led flocks along narrow canyon ledges toward hidden springs.',
       esvText:
-        'The LORD is my shepherd; I shall not want. Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me... Surely goodness and mercy shall follow me all the days of my life.',
+        'The LORD is my shepherd; I shall not want. ... Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me... Surely goodness and mercy shall follow me all the days of my life, and I shall dwell in the house of the LORD forever.',
     },
     trial: {
       prompt: 'What surprising force does the Hebrew verb yirdep̄ûnî (יִרְדְּפוּנִי, “shall follow me”) carry in Psalm 23:6?',
@@ -158,9 +158,9 @@ export const WISDOM_BOOKS: BibleBookEntry[] = [
     approxYear: -950,
     chapters: 31,
     primaryLocation: 'Jerusalem Royal Court & City Gates',
-    modernLocation: 'Jerusalem',
-    lat: 31.782,
-    lon: 35.224,
+    modernLocation: 'Ophel Royal Quarter, Jerusalem',
+    lat: 31.776,
+    lon: 35.236,
     waypointKind: 'city',
     summary:
       'Skillful living in God’s ordered world: personified Lady Wisdom calls out in bustling city markets, offering practical discernment for speech, work, friendship, justice, and humility rooted in reverence for YHWH.',
@@ -226,18 +226,18 @@ export const WISDOM_BOOKS: BibleBookEntry[] = [
     eraLabel: 'Royal Wisdom Reflection (c. 935 BCE)',
     approxYear: -935,
     chapters: 12,
-    primaryLocation: 'Jerusalem Gardens & Pools',
-    modernLocation: 'Jerusalem / Solomon’s Pools Area',
+    primaryLocation: 'Solomon’s Pools & Gardens',
+    modernLocation: 'Solomon’s Pools (near Bethlehem)',
     lat: 31.69,
     lon: 35.17,
     waypointKind: 'city',
     summary:
       'With bracing honesty, Qoheleth tests wealth, pleasure, toil, and status “under the sun”—exposing how fleeting every attempt to control life is, and calling readers to savor daily bread, joy, and reverence for God.',
     passage: {
-      reference: 'Ecclesiastes 1:2; 3:11',
+      reference: 'Ecclesiastes 1:2; 3:11b',
       language: 'hebrew',
       originalText:
-        'הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת הֲבֵל הֲבָלִים הַכֹּל הָבֶל׃ ... גַּם אֶת־הָעֹלָם נָתַן בְּלִבָּם׃',
+        'הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת הֲבֵל הֲבָלִים הַכֹּל הָבֶל׃ ... גַּם אֶת־הָעֹלָם נָתַן בְּלִבָּם',
       transliteration:
         'Hăḇēl hăḇālîm ʾāmar Qōheleṯ, hăḇēl hăḇālîm hakkōl hāḇel... Gam ʾeṯ-hāʿōlām nāṯan belibbām.',
       lexemes: [
@@ -261,7 +261,7 @@ export const WISDOM_BOOKS: BibleBookEntry[] = [
       historicalContext:
         'Part of the Hebrew Bible’s Five Festal Scrolls (Megillot), read aloud during the joyful autumn Feast of Booths (Sukkot) under temporary leafy shelters to celebrate God’s gifts amidst life’s transience.',
       esvText:
-        'Vanity of vanities, says the Preacher, vanity of vanities! All is vanity. ... Also, he has put eternity into man’s heart.',
+        'Vanity of vanities, says the Preacher, vanity of vanities! All is vanity. ... Also, he has put eternity into man’s heart, ...',
     },
     trial: {
       prompt: 'What is the literal physical meaning of the recurring Hebrew word heḇel (הֶבֶל, rendered “vanity”) in Ecclesiastes 1:2?',

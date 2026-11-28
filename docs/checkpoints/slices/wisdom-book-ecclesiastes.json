@@ -1,0 +1,12 @@
+{
+  "sliceId": "wisdom-book-ecclesiastes",
+  "division": "wisdom",
+  "label": "Book: Ecclesiastes",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:53:47.577Z",
+  "durationSeconds": 126.8,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew: Consonants, pointing, and keys PASS; fix `בְּלִבָּם׃` → `בְּלִבָּם` (drop mid-verse sof pasuq) and cite `Ecclesiastes 1:2; 3:11b`.\n- ESV: 1:2 PASS; 3:11 truncates mid-sentence—use `\"…into man’s heart, ...\"` or complete with `\"…heart, yet so that he cannot find out what God has done from the beginning to the end.\"`\n- Geography: `31.69N,35.17E` is Solomon’s Pools (SW of Bethlehem, ~11 km SSW of Jerusalem), not Jerusalem proper; relabel `Solomon’s Pools (near Bethlehem)` or use `31.77N,35.23E` for Jerusalem’s King’s Garden/Pools.",
+  "error": ""
+}

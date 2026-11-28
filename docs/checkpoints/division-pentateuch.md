@@ -2,7 +2,7 @@
 
 - **Verifier Model:** `gemini-4-carbon-high` (Gemini 4 Carbon High)
 - **Verified Slices:** 8
-- **Updated:** 2026-11-28T09:37:20.962Z
+- **Updated:** 2026-11-28T10:22:02.065Z
 
 ## Books: Deuteronomy (`pentateuch-b03`)
 - **Status:** `PASS` (233.3s)
@@ -34,14 +34,14 @@ STATUS: PASS
 - Geography & Route: PASS (`30.962N,46.103E` pinpoints Tell el-Muqayyar/Ur in Dhi Qar, Iraq; Dhi Qar → Hebron, West Bank accurately maps the named patriarchal anchors, though the full narrative routes via Haran and closes in Goshen, Egypt)
 
 ## Book: Leviticus (`pentateuch-book-leviticus`)
-- **Status:** `NEEDS_FIXES` (249.5s)
+- **Status:** `PASS` (132.3s)
 
-STATUS: NEEDS_FIXES
-- Title & Gloss (`וַיִּקְרָא/Wayyiqrāʾ="And He called"`): PASS
-- Leviticus 19:18 Hebrew (MT): PASS
-- Key Transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS
-- ESV Wording: PASS
-- Geography / Route: Route setting (`Foot of Mount Sinai (Tabernacle)`, `South Sinai, Egypt`) is accurate, but `28.62N,33.92E` lies ~8–10 km NW of the mountain; change to `(28.57N,33.96E | South Sinai, Egypt)` for the Plain of ar-Rahah encampment at the foot of Jebel Musa (or `28.56N,33.98E` at St. Catherine's Monastery).
+STATUS: PASS
+- Book title & Hebrew (`וַיִּקְרָא`/`Wayyiqrāʾ`="And He called"): PASS
+- Hebrew text (Leviticus 19:18): PASS (consonants, pointing, dageshim, maqqefs, pausal `עַמֶּךָ`, plene `כָּמוֹךָ`, and `אֲנִי יְהוָה׃` match MT)
+- Key transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS
+- ESV wording: PASS (exact verbatim wording and punctuation)
+- Geography/route: PASS (Plain of ar-Rahah at `28.57N,33.96E` in South Sinai, Egypt accurately places the Mount Sinai encampment of Lev 1:1; 27:34 northwest of Jebel Musa)
 
 ## Book: Numbers (`pentateuch-book-numbers`)
 - **Status:** `PASS` (237.2s)
@@ -62,21 +62,21 @@ STATUS: PASS
 - Route & Chronology: PASS (follows canonical Gen 11–25 sequence and consistent 2166–1991 BCE chronology; minor detours like Hobah and Gerar reasonably omitted).
 
 ## Hero Path: Joseph (`pentateuch-path-joseph`)
-- **Status:** `NEEDS_FIXES` (84.6s)
+- **Status:** `NEEDS_FIXES` (202.7s)
 
 STATUS: NEEDS_FIXES
 - Hebrew (`יוֹסֵף`): PASS
-- ESV wording: PASS (`Valley of Hebron`, `Shechem`, `Dothan`, `land of Goshen`), except Stop 4 should be `Egypt` (Gen 37:36; 39:1), not `On`.
-- Stops 1–3, 5: PASS
-- Stop 4 (`On`): Fix to `Egypt` (Memphis `29.845N,31.251E` or Avaris `30.787N,31.822E`, c. 1898–1885 BCE); `On` (`30.129N,31.308E`) only appears c. 1885 BCE as Potiphera's city (Gen 41:45), not Joseph's enslavement/prison site.
-- Route end: Add c. 1859 BCE burial trip to `Machpelah` (`31.525N,35.111E`) and return to `Egypt` (Gen 50:13–14).
+- ESV wording: PASS (all six toponyms match Gen 37–50 ESV)
+- Stops 1–3, 6: PASS
+- 4.Egypt: `4.Egypt(29.845N,31.251E,c. 1898–1876 BCE)` (use Memphis near On, Gen 41:45; Avaris sits <1 km from Stop 5, collapsing Gen 46:29, and date omits 1885–1876 BCE)
+- 5.land of Goshen: PASS with Stop 4 at Memphis (or `30.558N,31.883E`, Wadi Tumilat)
+- 7.Egypt: `7.Egypt(29.845N,31.251E,c. 1859–1805 BCE)` (returned c. 1859 BCE, Gen 50:14; died c. 1805 BCE, Gen 50:26)
 
 ## Hero Path: Moses & The Exodus (`pentateuch-path-moses`)
-- **Status:** `NEEDS_FIXES` (139.8s)
+- **Status:** `PASS` (66s)
 
-STATUS: NEEDS_FIXES
-- Hebrew Spelling (`מֹשֶׁה`): PASS
-- ESV Wording: PASS (`Raamses`, `Rameses`, and `Kadesh-barnea` match ESV).
-- Site Coordinates: PASS
-- Dates (Stops 2, 8): Update Stop 2 to `c. 1486–1446 BCE` and Stop 8 to `c. 1445–1407 BCE` (covers 40th-year return, Num 20:1).
-- Route (Stop 8 -> 9): Direct line crosses Canaan and the Dead Sea; insert `9.Elath & Ezion-geber(29.547N,34.98E,c. 1406 BCE)` (Deut 2:8) before `10.Mount Nebo` for the Edom detour (Num 21:4).
+STATUS: PASS
+- Hebrew (`מֹשֶׁה`): PASS (exact Masoretic consonantal text and vowel pointing).
+- ESV Wording: PASS (matches ESV rendering throughout, including `Raamses` in Exod 1:11 vs. `Rameses` in Exod 12:37, and exact hyphenation/casing for `Kadesh-barnea` and `Ezion-geber`).
+- Geographic Coordinates: PASS (accurate coordinates for Qantir/Avaris, Midian, Jebel Musa, northern Suez crossing, Western Sinai route, Tell el-Qudeirat, Tell el-Kheleifeh, and Mount Nebo).
+- Route & Chronology: PASS (faithful narrative sequence from Exod 1 to Deut 34 and internally consistent early-date chronology, c. 1526–1406 BCE).

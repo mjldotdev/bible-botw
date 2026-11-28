@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-book-ezekiel",
+  "division": "major-prophets",
+  "label": "Book: Ezekiel",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:11:43.172Z",
+  "durationSeconds": 153.9,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Hebrew/Transliteration: PASS (`יְחֶזְקֵאל`/`Yeḥezqēʾl`=\"God strengthens\", Masoretic consonants/pointing of Ezekiel 36:26—including defective `וַהֲסִרֹתִי` and dagesh/spirantization in `בְּקִרְבְּכֶם` and `מִבְּשַׂרְכֶם`—and Key SBL transliterations `lēḇ hāʾeḇen / lēḇ bāśār`, `rûaḥ ḥăḏāšāh` are exact).\n- ESV Wording: PASS (verbatim match to Ezekiel 36:26 ESV, including punctuation).\n- Geography/Route: PASS (Chebar Canal / *nār Kabari* near Nippur in Babylonia matches Ezekiel's exilic setting; `32.126N, 45.23E` accurately pinpoints Tell Nuffar [Nippur] in Al-Qadisiyyah Governorate, Southern Iraq).",
+  "error": ""
+}

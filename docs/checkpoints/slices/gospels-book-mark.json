@@ -3,10 +3,10 @@
   "division": "gospels",
   "label": "Book: Mark",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T09:30:49.773Z",
-  "durationSeconds": 43.5,
+  "timestamp": "2026-11-28T10:19:28.971Z",
+  "durationSeconds": 104.6,
   "exitCode": 0,
-  "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Greek/Spelling: Add `καὶ γὰρ` before `ὁ υἱὸς` in 10:45 to match ESV \"For even\"; fix key accent `καιρός=kairós` (acute on lemma, not grave `καιρὸς`); move `(Peter’s interpreter)` outside `\"According to Mark\"` (Papias gloss, not in Greek title).\n- ESV Wording: PASS on verbatim wording (1:15; 10:45); punctuate ellipsis as `gospel. ... For`.\n- Geography/Route: `32.881N,35.575E` locates Capernaum (`Tell Hum`) only; add `33.249N,35.694E` for Caesarea Philippi (`Banias`, foot of Mt. Hermon/Golan Heights) and Jerusalem (`31.778N,35.235E`) to reflect Mark’s Galilee-to-Jerusalem route (10:45 is en route to Jerusalem).",
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Title & Greek Spelling: PASS (`Κατὰ Μᾶρκον` / `Katà Mârkon` and Mark 1:15; 10:45 match NA28/UBS5/SBLGNT orthography, breathings, accents, and punctuation).\n- Key Transliterations: PASS (`kairós`, `metanoeîte`, `euangelíō`, `lýtron` are accurate, with `καιρός` properly restoring the lexical acute).\n- ESV Wording: PASS (exact verbatim match to ESV for both Mark 1:15 and 10:45).\n- Geography & Route: PASS (`32.881N,35.575E` accurately locates Tell Hum/Capernaum; `Capernaum → Caesarea Philippi (Banias) → Jerusalem` matches Mark's narrative arc).",
   "error": ""
 }

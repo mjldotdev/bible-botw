@@ -3,10 +3,10 @@
   "division": "pentateuch",
   "label": "Book: Leviticus",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T09:19:11.289Z",
-  "durationSeconds": 249.5,
+  "timestamp": "2026-11-28T09:41:21.703Z",
+  "durationSeconds": 132.3,
   "exitCode": 0,
-  "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Title & Gloss (`וַיִּקְרָא/Wayyiqrāʾ=\"And He called\"`): PASS\n- Leviticus 19:18 Hebrew (MT): PASS\n- Key Transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS\n- ESV Wording: PASS\n- Geography / Route: Route setting (`Foot of Mount Sinai (Tabernacle)`, `South Sinai, Egypt`) is accurate, but `28.62N,33.92E` lies ~8–10 km NW of the mountain; change to `(28.57N,33.96E | South Sinai, Egypt)` for the Plain of ar-Rahah encampment at the foot of Jebel Musa (or `28.56N,33.98E` at St. Catherine's Monastery).",
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Book title & Hebrew (`וַיִּקְרָא`/`Wayyiqrāʾ`=\"And He called\"): PASS\n- Hebrew text (Leviticus 19:18): PASS (consonants, pointing, dageshim, maqqefs, pausal `עַמֶּךָ`, plene `כָּמוֹךָ`, and `אֲנִי יְהוָה׃` match MT)\n- Key transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS\n- ESV wording: PASS (exact verbatim wording and punctuation)\n- Geography/route: PASS (Plain of ar-Rahah at `28.57N,33.96E` in South Sinai, Egypt accurately places the Mount Sinai encampment of Lev 1:1; 27:34 northwest of Jebel Musa)",
   "error": ""
 }

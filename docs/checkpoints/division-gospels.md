@@ -2,7 +2,7 @@
 
 - **Verifier Model:** `gemini-4-carbon-high` (Gemini 4 Carbon High)
 - **Verified Slices:** 5
-- **Updated:** 2026-11-28T09:37:20.961Z
+- **Updated:** 2026-11-28T10:22:02.065Z
 
 ## Book: John (`gospels-book-john`)
 - **Status:** `PASS` (193s)
@@ -14,43 +14,37 @@ STATUS: PASS
 - Geography/Route: PASS (`32.747N,35.339E` matches traditional Cana at Kafr Kanna; Sychar/Nablus and N–S corridor are accurate, though chs. 2–4 narrative sequence runs Cana→Jerusalem→Sychar→Cana).
 
 ## Book: Luke (`gospels-book-luke`)
-- **Status:** `NEEDS_FIXES` (77.1s)
+- **Status:** `PASS` (49.3s)
 
-STATUS: NEEDS_FIXES
-- Greek text (Luke 4:18; 19:10): PASS
-- Title: `Κατὰ Λουκᾶν/Katà Loukân` PASS; move editorial note outside literal gloss quotes: `"According to Luke" (Companion of Paul)`.
-- Key: Change `ἔχρισέν=échrisen` to `ἔχρισεν=échrisen` (drop secondary enclitic acute induced by `με` when cited standalone); `τὸ ἀπολωλός=tò apolōlós` PASS.
-- ESV wording: PASS
-- Geography/Route: `32.702N,35.298E` PASS (Nazareth); change route/region to `Nazareth → Jericho → Jerusalem → Emmaus, Israel / West Bank` (Jericho lies in the West Bank, and "Jerusalem Corridor" denotes only Jerusalem's western approach).
+STATUS: PASS
+- Greek spelling & transliteration: PASS (`Κατὰ Λουκᾶν`/`Katà Loukân`, Luke 4:18a and 19:10 match NA28/SBLGNT—including `εἵνεκεν` and enclitic accentuation `ἔχρισέν με`—and key forms `ἔχρισεν=échrisen`, `τὸ ἀπολωλός=tò apolōlós` are exact).
+- ESV wording: PASS (Luke 4:18a and 19:10 match ESV verbatim).
+- Geography & route: PASS (`32.702N,35.298E` accurately marks Nazareth; `Nazareth → Jericho → Jerusalem → Emmaus` across `Israel / West Bank` accurately reflects Luke's narrative route).
 
 ## Book: Mark (`gospels-book-mark`)
-- **Status:** `NEEDS_FIXES` (43.5s)
+- **Status:** `PASS` (104.6s)
 
-STATUS: NEEDS_FIXES
-- Greek/Spelling: Add `καὶ γὰρ` before `ὁ υἱὸς` in 10:45 to match ESV "For even"; fix key accent `καιρός=kairós` (acute on lemma, not grave `καιρὸς`); move `(Peter’s interpreter)` outside `"According to Mark"` (Papias gloss, not in Greek title).
-- ESV Wording: PASS on verbatim wording (1:15; 10:45); punctuate ellipsis as `gospel. ... For`.
-- Geography/Route: `32.881N,35.575E` locates Capernaum (`Tell Hum`) only; add `33.249N,35.694E` for Caesarea Philippi (`Banias`, foot of Mt. Hermon/Golan Heights) and Jerusalem (`31.778N,35.235E`) to reflect Mark’s Galilee-to-Jerusalem route (10:45 is en route to Jerusalem).
+STATUS: PASS
+- Title & Greek Spelling: PASS (`Κατὰ Μᾶρκον` / `Katà Mârkon` and Mark 1:15; 10:45 match NA28/UBS5/SBLGNT orthography, breathings, accents, and punctuation).
+- Key Transliterations: PASS (`kairós`, `metanoeîte`, `euangelíō`, `lýtron` are accurate, with `καιρός` properly restoring the lexical acute).
+- ESV Wording: PASS (exact verbatim match to ESV for both Mark 1:15 and 10:45).
+- Geography & Route: PASS (`32.881N,35.575E` accurately locates Tell Hum/Capernaum; `Capernaum → Caesarea Philippi (Banias) → Jerusalem` matches Mark's narrative arc).
 
 ## Book: Matthew (`gospels-book-matthew`)
-- **Status:** `NEEDS_FIXES` (88.4s)
+- **Status:** `PASS` (43.5s)
 
-STATUS: NEEDS_FIXES
-- Title: PASS (`Κατὰ Μαθθαῖον` / `Katà Maththaîon` matches NA28; Heb. *Mattityāhû* = "Gift of YHWH").
-- Greek Text: PASS (exact NA28 Matt 5:3, 17 spelling, breathings, accents, and punctuation).
-- Key: `πτωχοὶ=ptōchoí` -> `πτωχοί=ptōchoí` (isolated form takes acute, not contextual grave; or `πτωχοὶ=ptōchoì` to match the clause token).
-- ESV Wording: `heaven... Do` -> `heaven. ... Do` (verbatim ESV wording, but restore v. 3's final period to match ESV and `οὐρανῶν. ...`).
-- Geography: PASS (`32.881N,35.556E` accurately locates the Mount of Beatitudes on NW Lake Kinneret).
+STATUS: PASS
+- Hebrew/Aramaic/Greek Spelling: PASS (`Κατὰ Μαθθαῖον` / `Katà Maththaîon`, Hebrew etymology "Gift of YHWH", NA28/SBLGNT text of Matthew 5:3, 17, diacritics, enclitics, and key transliterations are exact).
+- ESV Wording: PASS (Matthew 5:3 and 5:17 match the ESV text, capitalization, and punctuation verbatim).
+- Geography/Route: PASS (`32.881N, 35.556E` accurately locates the Mount of Beatitudes in the Capernaum hills along the northwest shore of Lake Kinneret, Israel, matching the setting of Matthew 5).
 
 ## Hero Path: Jesus of Nazareth (`gospels-path-jesus`)
-- **Status:** `NEEDS_FIXES` (121.1s)
+- **Status:** `NEEDS_FIXES` (103.8s)
 
 STATUS: NEEDS_FIXES
-- Spelling (יֵשׁוּעַ / Ἰησοῦς): PASS
-- Stops 1–2, 7, 10–14: PASS
-- Stop 3: Date `c. 3 BCE – 27 CE` (closes post-Egypt gap, Matt 2:19–23).
-- Stop 4: ESV `Bethany across the Jordan` (John 1:28).
-- Stop 5: ESV `Wilderness of Judea (Quarantal)` (Matt 3:1).
-- Stop 6: ESV `Cana in Galilee` (John 2:1).
-- Stop 8: Visited going north from Judea (John 4:3–5), not Capernaum.
-- Stop 9: Bethsaida Plain `32.896N,35.616E` (`32.825N` is Kursi).
-- Stop 15: Split `Emmaus` (`31.808N,35.11E`) -> `Mount of Olives` (`31.778N,35.246E`).
+- Spelling (`יֵשׁוּעַ` / `Ἰησοῦς`): PASS
+- 10 (ESV): Change to `district of Tyre and Sidon` (Matt 15:21) or `region of Tyre` (Mark 7:24).
+- 16 (ESV): Ascension reads `the mount called Olivet` (Acts 1:12) / `Bethany` (Luke 24:50).
+- Route 6–7: Insert `Jerusalem/Judea` (John 2:13–4:3) before `7.Sychar` (northbound from Judea, not south from Cana).
+- Route 15–16: Insert `Jerusalem` (plus `Galilee`, Matt 28:16) before `16` (40 days post-Easter, May 30 CE).
+- Coords: PASS except shift `12.Jericho` to Herodian Jericho (`31.852N,35.433E`).

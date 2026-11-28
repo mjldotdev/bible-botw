@@ -3,10 +3,10 @@
   "division": "gospels",
   "label": "Hero Path: Jesus of Nazareth",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T09:37:20.961Z",
-  "durationSeconds": 121.1,
+  "timestamp": "2026-11-28T10:22:02.064Z",
+  "durationSeconds": 103.8,
   "exitCode": 0,
   "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Spelling (יֵשׁוּעַ / Ἰησοῦς): PASS\n- Stops 1–2, 7, 10–14: PASS\n- Stop 3: Date `c. 3 BCE – 27 CE` (closes post-Egypt gap, Matt 2:19–23).\n- Stop 4: ESV `Bethany across the Jordan` (John 1:28).\n- Stop 5: ESV `Wilderness of Judea (Quarantal)` (Matt 3:1).\n- Stop 6: ESV `Cana in Galilee` (John 2:1).\n- Stop 8: Visited going north from Judea (John 4:3–5), not Capernaum.\n- Stop 9: Bethsaida Plain `32.896N,35.616E` (`32.825N` is Kursi).\n- Stop 15: Split `Emmaus` (`31.808N,35.11E`) -> `Mount of Olives` (`31.778N,35.246E`).",
+  "output": "STATUS: NEEDS_FIXES\n- Spelling (`יֵשׁוּעַ` / `Ἰησοῦς`): PASS\n- 10 (ESV): Change to `district of Tyre and Sidon` (Matt 15:21) or `region of Tyre` (Mark 7:24).\n- 16 (ESV): Ascension reads `the mount called Olivet` (Acts 1:12) / `Bethany` (Luke 24:50).\n- Route 6–7: Insert `Jerusalem/Judea` (John 2:13–4:3) before `7.Sychar` (northbound from Judea, not south from Cana).\n- Route 15–16: Insert `Jerusalem` (plus `Galilee`, Matt 28:16) before `16` (40 days post-Easter, May 30 CE).\n- Coords: PASS except shift `12.Jericho` to Herodian Jericho (`31.852N,35.433E`).",
   "error": ""
 }

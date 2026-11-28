@@ -1,0 +1,12 @@
+{
+  "sliceId": "wisdom-book-song-of-solomon",
+  "division": "wisdom",
+  "label": "Book: Song of Solomon",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:57:49.657Z",
+  "durationSeconds": 242.1,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Hebrew title & transliteration: PASS (`שִׁיר הַשִּׁירִים` / `Šîr Haššîrîm` and superlative gloss are exact).\n- Song 8:6 Hebrew & key: PASS (WLC pointing—including `כַחוֹתָם` vs. post-disjunctive `כַּחוֹתָם`, `רִשְׁפֵּי`, and single-word `שַׁלְהֶבֶתְיָה`—plus `ḥôṯām` and `šalheḇeṯyāh` are accurate).\n- ESV wording: PASS (verbatim match to Song of Solomon 8:6 across the ellipsis).\n- Geography: PASS (`31.462N, 35.388E` pinpoints Ein Gedi; Ein Gedi, coastal Israel's Sharon Plain, and Lebanon accurately reflect the book's settings).",
+  "error": ""
+}

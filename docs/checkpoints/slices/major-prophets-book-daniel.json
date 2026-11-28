@@ -1,0 +1,12 @@
+{
+  "sliceId": "major-prophets-book-daniel",
+  "division": "major-prophets",
+  "label": "Book: Daniel",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T10:15:02.931Z",
+  "durationSeconds": 199.8,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Name/Hebrew: PASS\n- Aramaic (Dan 7:13–14): Replace `עָלַם׃` with `עָלַם ...` (false mid-verse sof pasuq; v. 14 continues). All consonants and vowel pointings PASS.\n- Key: Change `keḇar` to `kəḇar` (vocal sheva is `ə` in SBL academic style; `e` marks segol); `ʾĕnāš` and `šolṭān ʿālam` PASS.\n- ESV: Fix mid-sentence casing/punctuation to `\"... and behold, with the clouds of heaven there came one like a son of man, ... And to him was given dominion and glory and a kingdom, ... his dominion is an everlasting dominion, ...\"`\n- Geography: PASS",
+  "error": ""
+}

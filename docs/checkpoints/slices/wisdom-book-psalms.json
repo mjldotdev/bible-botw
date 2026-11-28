@@ -1,0 +1,12 @@
+{
+  "sliceId": "wisdom-book-psalms",
+  "division": "wisdom",
+  "label": "Book: Psalms",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:50:19.616Z",
+  "durationSeconds": 165.3,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Title & Key Transliterations: PASS (`תְּהִלִּים`/`Tehillîm`, `צַלְמָוֶת`=`ṣalmāweṯ`, `יִרְדְּפוּנִי`=`yirdep̄ûnî`, `חֶסֶד`=`ḥeseḏ`).\n- Hebrew Text (Ps 23:1, 4, 6): Remove spurious *sof pasuq* on mid-verse `חַיָּי׃` → `חַיָּי ...` (or complete v. 6: `חַיָּי וְשַׁבְתִּי בְּבֵית־יְהוָה לְאֹרֶךְ יָמִים׃`).\n- ESV Wording: Insert ellipsis for omitted vv. 2–3 (`want. ... Even though`) and replace mid-verse period `life.\"` with `life, ...\"` (or complete v. 6: `life, and I shall dwell in the house of the LORD forever.\"`).\n- Geography/Route: PASS.",
+  "error": ""
+}
