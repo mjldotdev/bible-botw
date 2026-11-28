@@ -7,10 +7,14 @@ import { MINOR_PROPHETS_A_BOOKS } from './books/minorProphetsA';
 import { MINOR_PROPHETS_B_BOOKS } from './books/minorProphetsB';
 import { GOSPELS_BOOKS } from './books/gospels';
 import { ACTS_AND_PAUL_A_BOOKS } from './books/actsAndPaulA';
+import { ACTS_AND_PAUL_B_BOOKS } from './books/actsAndPaulB';
+import { GENERAL_EPISTLES_A_BOOKS } from './books/generalAndRevelationA';
+import { GENERAL_EPISTLES_B_BOOKS } from './books/generalAndRevelationB';
 import { PENTATEUCH_PATHS } from './paths/pentateuchPaths';
 import { HISTORICAL_PATHS } from './paths/historicalPaths';
 import { PROPHETS_PATHS } from './paths/prophetsPaths';
 import { JESUS_PATH } from './paths/jesusPath';
+import { ACTS_AND_REVELATION_PATHS } from './paths/actsAndRevelationPaths';
 
 export const DIVISION_META: Record<CanonDivision, { label: string; range: string; testament: 'old' | 'new' }> = {
   pentateuch: { label: 'Pentateuch (Torah)', range: 'Genesis – Deuteronomy', testament: 'old' },
@@ -32,6 +36,9 @@ export const ALL_BOOKS: BibleBookEntry[] = [
   ...MINOR_PROPHETS_B_BOOKS,
   ...GOSPELS_BOOKS,
   ...ACTS_AND_PAUL_A_BOOKS,
+  ...ACTS_AND_PAUL_B_BOOKS,
+  ...GENERAL_EPISTLES_A_BOOKS,
+  ...GENERAL_EPISTLES_B_BOOKS,
 ].sort((a, b) => a.order - b.order);
 
 export const ALL_HERO_PATHS: HeroPath[] = [
@@ -39,6 +46,7 @@ export const ALL_HERO_PATHS: HeroPath[] = [
   ...HISTORICAL_PATHS,
   ...PROPHETS_PATHS,
   JESUS_PATH,
+  ...ACTS_AND_REVELATION_PATHS,
 ];
 
 export const BOOKS_BY_ID: Record<string, BibleBookEntry> = Object.fromEntries(

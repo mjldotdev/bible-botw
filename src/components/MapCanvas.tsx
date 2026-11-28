@@ -30,7 +30,12 @@ interface GeoCountry {
   polygons: [number, number][][][];
 }
 
-const WORLD_COUNTRIES = (worldGeoData as { countries: GeoCountry[] }).countries;
+const WORLD_GEO = worldGeoData as {
+  land: [number, number][][][];
+  countries: GeoCountry[];
+};
+const WORLD_LAND = WORLD_GEO.land;
+const WORLD_COUNTRIES = WORLD_GEO.countries;
 
 interface TowerScanWave {
   lon: number;
@@ -244,13 +249,11 @@ export const MapCanvas: React.FC<MapCanvasProps> = ({
       }
       ctx.restore();
 
-      // 2. Ancient Landmass Base + Sheikah Topographic Rim Glow
+      // 2. Pure Borderless Ancient Landmass Base + Sheikah Topographic Rim Glow
       ctx.save();
       ctx.beginPath();
-      for (const country of WORLD_COUNTRIES) {
-        for (const poly of country.polygons) {
-          drawPolygonPath(ctx, poly[0], camera, width, height);
-        }
+      for (const poly of WORLD_LAND) {
+        drawPolygonPath(ctx, poly[0], camera, width, height);
       }
 
       // Coastal bathymetry halo
@@ -258,12 +261,12 @@ export const MapCanvas: React.FC<MapCanvasProps> = ({
       ctx.lineWidth = 5;
       ctx.stroke();
 
-      // Ancient relief fill (warm obsidian-slate stone)
+      // Ancient relief fill (warm obsidian-slate stone — zero modern political lines!)
       ctx.fillStyle = '#1b2429';
       ctx.fill();
 
-      // Crisp etched coastline
-      ctx.strokeStyle = 'rgba(224, 210, 182, 0.34)';
+      // Crisp etched natural coastline only
+      ctx.strokeStyle = 'rgba(224, 210, 182, 0.36)';
       ctx.lineWidth = 1.15;
       ctx.stroke();
       ctx.restore();
@@ -618,11 +621,14 @@ export const MapCanvas: React.FC<MapCanvasProps> = ({
         ctx.fillStyle = synced ? '#4de1ff' : '#f0b342';
         ctx.fill();
 
-        if (camera.zoom >= 0.95) {
-          ctx.font = '600 10px Cinzel, serif';
+        if (camera.zoom >= 1.25 || (tower.id !== 'tower-zion' && tower.id !== 'tower-galilee' && camera.zoom >= 1.0)) {
+          ctx.font = '600 9.5px Cinzel, serif';
+          const tw = ctx.measureText(tower.name).width + 8;
+          ctx.fillStyle = 'rgba(10, 15, 20, 0.72)';
+          ctx.fillRect(tx - tw / 2, ty + 13, tw, 13);
           ctx.fillStyle = synced ? '#a8f0ff' : '#f7d288';
           ctx.textAlign = 'center';
-          ctx.fillText(tower.name, tx, ty + 22);
+          ctx.fillText(tower.name, tx, ty + 23);
         }
       }
       ctx.restore();

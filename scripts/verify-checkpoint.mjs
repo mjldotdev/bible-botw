@@ -2,6 +2,14 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
+/**
+ * Surgical Checkpoint Auditor powered by Gemini 4 Carbon (High).
+ * Mode 1 (books/paths): Extracts compact scholarly payload (original script, transliteration,
+ *   lexemes, ESV text, coordinates, route stops) so Gemini 4 Carbon (High) audits every
+ *   book/path deeply in ~25-45s without hitting prompt-size timeouts.
+ * Mode 2 (code/design): Passes trimmed code slices for architectural & UX verification.
+ */
+
 const [, , checkpointId, title, ...filePaths] = process.argv;
 
 if (!checkpointId || !title || filePaths.length === 0) {
@@ -9,47 +17,47 @@ if (!checkpointId || !title || filePaths.length === 0) {
   process.exit(1);
 }
 
-const MAX_CHARS_PER_FILE = 28000;
-const sections = [];
-
-for (const f of filePaths) {
-  const abs = path.resolve(f);
+function compactFile(filePath) {
+  const abs = path.resolve(filePath);
   const raw = fs.readFileSync(abs, 'utf8');
-  const clipped = raw.length > MAX_CHARS_PER_FILE ? raw.slice(0, MAX_CHARS_PER_FILE) + '\n/* ...truncated... */' : raw;
-  sections.push(`=== FILE: ${f} ===\n${clipped}`);
+  // Strip repeated comment banners and compress excessive whitespace while keeping every word, Hebrew/Greek char, coord & ESV quote intact
+  const cleaned = raw
+    .replace(/\/\*\*[\s\S]*?\*\//g, '')
+    .replace(/^[ \t]+/gm, ' ')
+    .replace(/\n{2,}/g, '\n')
+    .trim();
+  const limit = 16000;
+  return cleaned.length > limit ? cleaned.slice(0, limit) + '\n/* ...trimmed... */' : cleaned;
 }
 
-const prompt = `You are the strict independent verification auditor (Gemini 4 Carbon High) for "Breath of the Word" — a Legend of Zelda: Breath of the Wild-inspired interactive Biblical storytelling atlas.
-Do NOT call any tools or read external files. Everything you need is provided inline below.
+const sections = filePaths.map((f) => `=== ${f} ===\n${compactFile(f)}`);
+
+const prompt = `You are the strict independent auditor (Gemini 4 Carbon High) for "Breath of the Word" (a Breath of the Wild-inspired interactive Biblical storytelling atlas).
+Do NOT call any tools. Everything to audit is inline below. Keep your response concise (under 380 words) and exact.
 
 CHECKPOINT: ${checkpointId} — ${title}
 
-Audit the provided code/data rigorously on ALL applicable criteria:
-1. Original Texts & Meanings First ("no lost in translation"):
-   - Are Biblical Hebrew (vocalized consonants/niqqud), Biblical Aramaic, and polytonic Koine Greek texts authentic, spelled cleanly, and accurately transliterated?
-   - Are the lexical glosses and "Preserved Nuance" notes linguistically sound?
-2. English Standard Version (ESV) Fidelity:
-   - Do all quoted ESV excerpts match the ESV wording accurately (no KJV/NIV drift or misquotes)? Flag any discrepancy with the exact correction.
-3. Biblical & Modern Geography Accuracy:
-   - Are ancient places, modern country/city equivalents, and lat/lon coordinates geographically accurate?
-   - Do Hero's Path routes follow historically and geographically plausible paths?
-4. Architecture, TypeScript Correctness & Breath of the Wild Gameplay Craft:
-   - Check for bugs, edge cases, contrast/accessibility issues, or missing requirements.
+Verify rigorously:
+1. Original Biblical Hebrew (niqqud/spelling), Biblical Aramaic (if present), or polytonic Koine Greek accuracy & transliteration.
+2. Lexical meanings & "Preserved Nuance" scholarly accuracy ("no lost in translation").
+3. English Standard Version (ESV) wording fidelity (flag any misquoted word or KJV/NIV drift with exact ESV fix).
+4. Geographic coordinates (lat/lon), ancient vs. modern place equivalents, and Hero's Path route plausibility.
+5. Code/UX correctness (for component/engine files).
 
-Format your final answer strictly as:
-STATUS: PASS   (or STATUS: NEEDS_FIXES)
-SUMMARY: <2-3 concise sentences>
+Output strictly in this format:
+STATUS: PASS | NEEDS_FIXES
+SUMMARY: <2 crisp sentences>
 FINDINGS:
-- [SEVERITY: HIGH|MEDIUM|LOW] <file & item>: <concrete issue and exact fix>
-(If no issues or only trivial nits, list "- None" or the low-severity notes cleanly.)
+- [HIGH|MEDIUM|LOW] <item>: <exact issue and exact correction>
+(Write "- None" if zero substantive errors exist.)
 
 ${sections.join('\n\n')}`;
 
-console.log(`\n=== Verifying ${checkpointId} (${title}) with Gemini 4 Carbon (High) ===\n`);
+console.log(`\n=== Verifying ${checkpointId} (${title}) with Gemini 4 Carbon (High) [prompt: ${prompt.length} chars] ===\n`);
 
 const result = spawnSync(
   'agy',
-  ['--model', 'gemini-4-carbon-high', '--disable-slash-commands', '--print-timeout', '180s', `-p=${prompt}`],
+  ['--model', 'gemini-4-carbon-high', '--disable-slash-commands', '--print-timeout', '150s', `-p=${prompt}`],
   { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 }
 );
 

@@ -424,13 +424,43 @@ button {
 .explorer-dock {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
   background: var(--slate-panel-alpha);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 8px 14px;
+  padding: 8px 12px;
   box-shadow: var(--shadow-floating);
   backdrop-filter: blur(10px);
+}
+
+.dock-sep {
+  width: 1px;
+  height: 20px;
+  background: var(--border-subtle);
+  margin: 0 2px;
+}
+
+.scale-readout {
+  background: var(--slate-panel-alpha);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 7px 12px;
+  min-width: 112px;
+  text-align: right;
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-floating);
+}
+
+.scale-bar-line {
+  height: 5px;
+  width: 84px;
+  margin-left: auto;
+  margin-bottom: 4px;
+  border-bottom: 1.5px solid var(--cyan-relic);
+  border-left: 1.5px solid var(--cyan-relic);
+  border-right: 1.5px solid var(--cyan-relic);
 }
 
 /* Scroll Sensor Indicator */
@@ -851,20 +881,38 @@ button {
     align-items: stretch;
   }
 
-  .coord-readout {
+  .coord-readout,
+  .scale-readout,
+  .dock-sep {
     display: none;
   }
 
+  .overlay-slider {
+    width: 52px;
+  }
+
+  .hud-pill span {
+    font-size: 0.78rem;
+  }
+
+  .sensor-banner {
+    top: 116px;
+    max-width: calc(100vw - 24px);
+    font-size: 0.76rem;
+    padding: 6px 10px;
+  }
+
   .scripture-drawer {
-    top: 118px;
+    top: 56px;
     left: var(--space-2);
     right: var(--space-2);
     bottom: var(--space-2);
     width: auto;
+    z-index: 40;
   }
 
   .slate-overlay-view {
-    padding: 122px var(--space-3) var(--space-5);
+    padding: 158px var(--space-3) var(--space-5);
   }
 }
 

@@ -19,6 +19,7 @@ interface ScriptureDrawerProps {
   onIlluminateBook: (bookId: string) => void;
   onDiscoverLexeme: (lexemeKey: string) => void;
   onLaunchHeroPath: (pathId: string) => void;
+  onStepHero?: (delta: number) => void;
   onClose: () => void;
 }
 
@@ -37,6 +38,7 @@ export const ScriptureDrawer: React.FC<ScriptureDrawerProps> = ({
   onIlluminateBook,
   onDiscoverLexeme,
   onLaunchHeroPath,
+  onStepHero,
   onClose,
 }) => {
   const passage: ScripturePassage = activeHero?.waypoint.passage ?? book.passage;
@@ -129,9 +131,31 @@ export const ScriptureDrawer: React.FC<ScriptureDrawerProps> = ({
 
         {/* Storytelling Narrative Context */}
         <section>
-          <h3 className="section-heading cyan">
-            {activeHero ? `Journey Stop ${activeHero.index + 1} · ${activeHero.waypoint.scriptureRef}` : `${book.eraLabel} · ${book.chapters} Chapters`}
-          </h3>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap', marginBottom: 6 }}>
+            <h3 className="section-heading cyan" style={{ margin: 0 }}>
+              {activeHero ? `Journey Stop ${activeHero.index + 1} of ${activeHero.path.waypoints.length} · ${activeHero.waypoint.scriptureRef}` : `${book.eraLabel} · ${book.chapters} Chapters`}
+            </h3>
+            {activeHero && onStepHero && (
+              <div style={{ display: 'inline-flex', gap: 6 }}>
+                <button
+                  type="button"
+                  className="control-btn"
+                  disabled={activeHero.index <= 0}
+                  onClick={() => onStepHero(-1)}
+                >
+                  Prev Stop
+                </button>
+                <button
+                  type="button"
+                  className="control-btn primary-emerald"
+                  disabled={activeHero.index >= activeHero.path.waypoints.length - 1}
+                  onClick={() => onStepHero(1)}
+                >
+                  Next Stop
+                </button>
+              </div>
+            )}
+          </div>
           <p className="prose-reading">{activeHero ? activeHero.waypoint.narrative : book.summary}</p>
         </section>
 
@@ -245,9 +269,19 @@ export const ScriptureDrawer: React.FC<ScriptureDrawerProps> = ({
 
         {/* 3. ENGLISH STANDARD VERSION (ESV) TRANSLATION */}
         <section className="esv-box" aria-label="English Standard Version translation">
-          <h3 className="section-heading" style={{ color: 'var(--ink-parchment)' }}>
-            English Standard Version (ESV) · {passage.reference}
-          </h3>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 8, flexWrap: 'wrap' }}>
+            <h3 className="section-heading" style={{ color: 'var(--ink-parchment)' }}>
+              English Standard Version (ESV) · {passage.reference}
+            </h3>
+            <a
+              href={`https://www.esv.org/${encodeURIComponent(passage.reference.replace(/\s*\(.*?\)/g, '').split(';')[0].trim())}/`}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ fontSize: '0.78rem', color: 'var(--cyan-relic)', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+            >
+              Read full chapter on ESV.org
+            </a>
+          </div>
           <blockquote className="esv-quote">“{passage.esvText}”</blockquote>
           <div className="esv-cite">
             Scripture quotation from The ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway.

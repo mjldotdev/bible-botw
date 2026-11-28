@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ALL_BOOKS, ALL_HERO_PATHS, BOOKS_BY_ID, HERO_PATHS_BY_ID } from './data';
 import { REGIONAL_TOWERS } from './data/geography';
 import { MapCanvas } from './components/MapCanvas';
@@ -30,6 +30,7 @@ import {
   DEFAULT_CAMERA,
   MAX_ZOOM,
   MIN_ZOOM,
+  baseScaleForViewport,
   buildHeroRoute,
   distanceKm,
   formatCoord,
@@ -137,39 +138,46 @@ export const App: React.FC = () => {
     return wp ? { path: activeHeroPath, waypoint: wp, index: idx } : null;
   }, [heroPathMode, activeHeroPath, sampledHero]);
 
-  // Smooth Hero's Path Playback Loop
+  const heroProgressRef = useRef(heroProgress);
+  heroProgressRef.current = heroProgress;
+
+  // Smooth Hero's Path Playback Loop (pure sibling state updates — zero cascading useEffect renders)
   useEffect(() => {
-    if (!heroPathMode || !heroPlaying) return;
+    if (!heroPathMode || !heroPlaying || !activeHeroRoute) return;
     let last = performance.now();
     let raf = 0;
 
     const tick = (now: number) => {
-      const dt = Math.min(0.08, (now - last) / 1000);
+      const dt = Math.min(0.05, Math.max(0.008, (now - last) / 1000));
       last = now;
-      setHeroProgress((prev) => {
-        const next = prev + dt * 0.045 * heroSpeed;
-        if (next >= 1) {
-          setHeroPlaying(false);
-          return 1;
-        }
-        return next;
-      });
+      const next = Math.min(1, heroProgressRef.current + dt * 0.045 * heroSpeed);
+      heroProgressRef.current = next;
+      setHeroProgress(next);
+
+      if (followHero) {
+        const pos = sampleHeroRoute(activeHeroRoute, next);
+        setCamera((cam) => {
+          const dLon = pos.lon - cam.centerLon;
+          const dLat = pos.lat - cam.centerLat;
+          if (Math.abs(dLon) < 0.002 && Math.abs(dLat) < 0.002) return cam;
+          return {
+            ...cam,
+            centerLon: cam.centerLon + dLon * 0.14,
+            centerLat: cam.centerLat + dLat * 0.14,
+          };
+        });
+      }
+
+      if (next >= 1) {
+        setHeroPlaying(false);
+        return;
+      }
       raf = requestAnimationFrame(tick);
     };
 
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [heroPathMode, heroPlaying, heroSpeed]);
-
-  // Auto-follow camera smoothly when Hero's Path is playing
-  useEffect(() => {
-    if (!heroPathMode || !followHero || !sampledHero) return;
-    setCamera((cam) => ({
-      ...cam,
-      centerLon: cam.centerLon + (sampledHero.lon - cam.centerLon) * 0.14,
-      centerLat: cam.centerLat + (sampledHero.lat - cam.centerLat) * 0.14,
-    }));
-  }, [heroPathMode, followHero, sampledHero]);
+  }, [heroPathMode, heroPlaying, heroSpeed, followHero, activeHeroRoute]);
 
   // Keyboard Shortcuts: X = Hero's Path, M = Modern Overlay, Esc = Close Drawer, WASD/Arrows = Pilgrim Walk
   useEffect(() => {
@@ -214,9 +222,9 @@ export const App: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [pilgrimMode, activeTab, camera.zoom]);
 
-  // Nearest undiscovered scroll for Pilgrim Sensor HUD
+  // Nearest undiscovered scroll for Pilgrim Sensor HUD & Shrine Proximity Encounter
   const nearestScroll = useMemo(() => {
-    if (!sensorActive) return null;
+    if (!pilgrimMode && !sensorActive) return null;
     let best: { book: BibleBookEntry; km: number } | null = null;
     for (const b of ALL_BOOKS) {
       if (illuminatedSet.has(b.id)) continue;
@@ -224,7 +232,19 @@ export const App: React.FC = () => {
       if (!best || km < best.km) best = { book: b, km };
     }
     return best;
-  }, [illuminatedSet, pilgrimPos, sensorActive]);
+  }, [illuminatedSet, pilgrimMode, pilgrimPos, sensorActive]);
+
+  // Dynamic Cartographic Scale Bar (real km & ancient biblical walking days for ~90px bar)
+  const scaleReadout = useMemo(() => {
+    const pxPerDegLon = baseScaleForViewport(typeof window !== 'undefined' ? window.innerWidth : 1280) * camera.zoom;
+    const kmPerDegLon = 111.32 * Math.cos((camera.centerLat * Math.PI) / 180);
+    const kmFor90Px = (90 / Math.max(1, pxPerDegLon)) * kmPerDegLon;
+    const niceSteps = [5, 10, 25, 50, 100, 250, 500, 1000];
+    const km = niceSteps.reduce((prev, curr) => (Math.abs(curr - kmFor90Px) < Math.abs(prev - kmFor90Px) ? curr : prev));
+    const daysWalk = km / 30;
+    const daysLabel = daysWalk < 1 ? `${Math.max(1, Math.round(km / 4))} hr walk` : `${daysWalk < 10 ? daysWalk.toFixed(1) : Math.round(daysWalk)} days' walk`;
+    return { km, daysLabel };
+  }, [camera.centerLat, camera.zoom]);
 
   const handleSelectBook = useCallback(
     (book: BibleBookEntry) => {
@@ -372,7 +392,12 @@ export const App: React.FC = () => {
         onPlaceStamp={handlePlaceStamp}
         onMovePilgrim={(lat, lon) => {
           setPilgrimPos({ lat, lon });
-          soundscape.playStep(false);
+          if (sensorActive && nearestScroll) {
+            const nextKm = distanceKm(lat, lon, nearestScroll.book.lat, nearestScroll.book.lon);
+            soundscape.playSensorPing(Math.max(0, 1 - nextKm / 600));
+          } else {
+            soundscape.playStep(false);
+          }
         }}
         onHoverGeo={setHoverGeo}
       />
@@ -472,14 +497,26 @@ export const App: React.FC = () => {
         </div>
       </header>
 
-      {/* TOAST / SENSOR BANNER */}
-      {(toastMessage || (sensorActive && nearestScroll && activeTab === 'atlas')) && (
+      {/* TOAST / SENSOR / SHRINE PROXIMITY BANNER */}
+      {(toastMessage || ((sensorActive || (pilgrimMode && nearestScroll && nearestScroll.km <= 65)) && nearestScroll && activeTab === 'atlas')) && (
         <div className="sensor-banner" role="status" aria-live="polite">
           <SensorRadarIcon size={16} />
           <span>
             {toastMessage ??
-              `Scroll Sensor locked on ${nearestScroll!.book.name} (${Math.round(nearestScroll!.km)} km away · ${Math.max(1, Math.round(nearestScroll!.km / 30))} day's walk)`}
+              (nearestScroll!.km <= 65
+                ? `Scroll Shrine Within Reach: ${nearestScroll!.book.name} (${Math.round(nearestScroll!.km)} km)`
+                : `Scroll Sensor: ${nearestScroll!.book.name} (${Math.round(nearestScroll!.km)} km · ${Math.max(1, Math.round(nearestScroll!.km / 30))} days' walk)`)}
           </span>
+          {!toastMessage && nearestScroll && nearestScroll.km <= 65 && (
+            <button
+              type="button"
+              className="control-btn primary-emerald"
+              style={{ padding: '3px 9px', fontSize: '0.76rem' }}
+              onClick={() => handleSelectBook(nearestScroll.book)}
+            >
+              Enter Shrine
+            </button>
+          )}
         </div>
       )}
 
@@ -595,6 +632,7 @@ export const App: React.FC = () => {
           onIlluminateBook={handleIlluminateBook}
           onDiscoverLexeme={handleDiscoverLexeme}
           onLaunchHeroPath={handleLaunchHeroPath}
+          onStepHero={currentHeroWaypoint ? handleStepHeroWaypoint : undefined}
           onClose={() => setSelectedBookId(null)}
         />
       )}
@@ -728,33 +766,62 @@ export const App: React.FC = () => {
             </section>
           ) : (
             <div className="explorer-dock">
-              <span style={{ fontSize: '0.84rem', color: 'var(--ink-sand)' }}>
-                Click any amber/cyan book shrine or tower — or activate
-              </span>
               <button
                 type="button"
                 className="control-btn primary-emerald"
                 onClick={() => handleLaunchHeroPath('jesus')}
               >
                 <HerosPathIcon size={15} />
-                Jesus&apos; Path
+                Jesus
               </button>
               <button
                 type="button"
                 className="control-btn"
                 onClick={() => handleLaunchHeroPath('abraham')}
               >
-                Abraham&apos;s Path
+                Abraham
               </button>
               <button
                 type="button"
                 className="control-btn"
                 onClick={() => handleLaunchHeroPath('moses')}
               >
-                Exodus Path
+                Exodus
+              </button>
+              <button
+                type="button"
+                className="control-btn"
+                onClick={() => handleLaunchHeroPath('paul')}
+              >
+                Paul
+              </button>
+              <span className="dock-sep" aria-hidden="true" />
+              <button
+                type="button"
+                className="control-btn"
+                onClick={() => setCamera({ centerLon: 35.25, centerLat: 32.15, zoom: 5.2 })}
+              >
+                Holy Land
+              </button>
+              <button
+                type="button"
+                className="control-btn"
+                onClick={() => setCamera({ centerLon: 26.5, centerLat: 37.8, zoom: 1.55 })}
+              >
+                Mediterranean
               </button>
             </div>
           )}
+
+          <div className="scale-readout tabular-nums" aria-label="Map scale">
+            <div className="scale-bar-line" />
+            <div style={{ fontSize: '0.75rem', color: 'var(--ink-parchment)', fontWeight: 500 }}>
+              {scaleReadout.km} km
+            </div>
+            <div style={{ fontSize: '0.7rem', color: 'var(--ink-sand)' }}>
+              ≈ {scaleReadout.daysLabel}
+            </div>
+          </div>
         </div>
       )}
 

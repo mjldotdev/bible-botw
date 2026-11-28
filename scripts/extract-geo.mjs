@@ -2,12 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import * as topojson from 'topojson-client';
 
-const worldPath = path.resolve('node_modules/world-atlas/countries-50m.json');
-const world = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
-const countries = topojson.feature(world, world.objects.countries);
+const countriesWorld = JSON.parse(fs.readFileSync(path.resolve('node_modules/world-atlas/countries-50m.json'), 'utf8'));
+const landWorld = JSON.parse(fs.readFileSync(path.resolve('node_modules/world-atlas/land-50m.json'), 'utf8'));
 
-// Biblical world bounding box: Western Mediterranean (Italy/Rome) to Persia/Elam,
-// Upper Nile/Sinai/Arabia to Black Sea/Macedonia/Caucasus.
+const countries = topojson.feature(countriesWorld, countriesWorld.objects.countries);
+const land = topojson.feature(landWorld, landWorld.objects.land);
+
 const MIN_LON = 4;
 const MAX_LON = 60;
 const MIN_LAT = 20;
@@ -36,26 +36,34 @@ function roundCoords(ring) {
   return out;
 }
 
-const filtered = [];
+// 1. Pure borderless coastlines for the Ancient Biblical Map (zero modern political borders!)
+const landPolygons = [];
+const landFeatures = land.type === 'FeatureCollection' ? land.features : [land];
+for (const feature of landFeatures) {
+  const geom = feature.geometry;
+  if (!geom) continue;
+  const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.type === 'MultiPolygon' ? geom.coordinates : [];
+  for (const poly of polys) {
+    if (poly.length && ringIntersectsBox(poly[0])) {
+      landPolygons.push(poly.map(roundCoords));
+    }
+  }
+}
 
+// 2. Modern political countries for the Modern Map Overlay
+const filteredCountries = [];
 for (const feature of countries.features) {
   const name = feature.properties?.name ?? 'Unknown';
   const geom = feature.geometry;
   if (!geom) continue;
-
   const polygons = geom.type === 'Polygon' ? [geom.coordinates] : geom.type === 'MultiPolygon' ? geom.coordinates : [];
   const keptPolys = [];
-
   for (const poly of polygons) {
-    if (!poly.length) continue;
-    const outer = poly[0];
-    if (ringIntersectsBox(outer)) {
+    if (poly.length && ringIntersectsBox(poly[0])) {
       keptPolys.push(poly.map(roundCoords));
     }
   }
-
   if (keptPolys.length > 0) {
-    // Compute visual label centroid clamped to our viewing box
     let sumLon = 0;
     let sumLat = 0;
     let count = 0;
@@ -69,7 +77,7 @@ for (const feature of countries.features) {
       }
     }
     const labelPoint = count > 0 ? [Math.round((sumLon / count) * 100) / 100, Math.round((sumLat / count) * 100) / 100] : null;
-    filtered.push({
+    filteredCountries.push({
       id: String(feature.id ?? name.toLowerCase().replace(/\s+/g, '-')),
       name,
       showModernLabel: !EXCLUDE_NAMES.has(name),
@@ -79,8 +87,6 @@ for (const feature of countries.features) {
   }
 }
 
-const outDir = path.resolve('src/data');
-fs.mkdirSync(outDir, { recursive: true });
-const outPath = path.join(outDir, 'biblicalWorldGeo.json');
-fs.writeFileSync(outPath, JSON.stringify({ countries: filtered }));
-console.log(`Generated ${outPath}: ${filtered.length} countries (${Math.round(fs.statSync(outPath).size / 1024)} KB)`);
+const outPath = path.resolve('src/data/biblicalWorldGeo.json');
+fs.writeFileSync(outPath, JSON.stringify({ land: landPolygons, countries: filteredCountries }));
+console.log(`Generated ${outPath}: ${landPolygons.length} borderless land polygons + ${filteredCountries.length} modern countries (${Math.round(fs.statSync(outPath).size / 1024)} KB)`);

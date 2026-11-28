@@ -16,5 +16,16 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
+    chunkSizeWarningLimit: 600,
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('biblicalWorldGeo.json')) return 'world-geo';
+          if (id.includes('/src/data/books/')) return 'bible-canon';
+          if (id.includes('/src/data/paths/')) return 'hero-paths';
+          if (id.includes('node_modules/react')) return 'react-vendor';
+        },
+      },
+    },
   },
 });
