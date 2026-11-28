@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-book-leviticus",
+  "division": "pentateuch",
+  "label": "Book: Leviticus",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:19:11.289Z",
+  "durationSeconds": 249.5,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Title & Gloss (`וַיִּקְרָא/Wayyiqrāʾ=\"And He called\"`): PASS\n- Leviticus 19:18 Hebrew (MT): PASS\n- Key Transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS\n- ESV Wording: PASS\n- Geography / Route: Route setting (`Foot of Mount Sinai (Tabernacle)`, `South Sinai, Egypt`) is accurate, but `28.62N,33.92E` lies ~8–10 km NW of the mountain; change to `(28.57N,33.96E | South Sinai, Egypt)` for the Plain of ar-Rahah encampment at the foot of Jebel Musa (or `28.56N,33.98E` at St. Catherine's Monastery).",
+  "error": ""
+}

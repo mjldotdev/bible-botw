@@ -43,7 +43,7 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
           meaning: 'Translates Hebrew ʾašrê (Psalm 1:1): not a passing mood, but the joyful status of those welcomed into God’s favor—even when destitute by worldly metrics.',
         },
         {
-          original: 'πτωχοὶ',
+          original: 'πτωχοί',
           transliteration: 'ptōchoí',
           literalGloss: 'utterly destitute / empty-handed beggars',
           grammar: 'G4434 · Adj. (Nom. Pl.)',
@@ -62,7 +62,7 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
       historicalContext:
         'Spoken above the basalt slopes near Capernaum to Galilean fishermen, peasants, tax collectors, and scribes living under Roman taxation.',
       esvText:
-        'Blessed are the poor in spirit, for theirs is the kingdom of heaven... Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.',
+        'Blessed are the poor in spirit, for theirs is the kingdom of heaven. ... Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.',
     },
     trial: {
       prompt: 'What does the Greek verb plērō̂sai (πληρῶσαι, “fulfill”) in Matthew 5:17 indicate about Jesus’ relationship to the Law and the Prophets?',
@@ -84,13 +84,13 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
     towerId: 'tower-galilee',
     originalTitle: 'Κατὰ Μᾶρκον',
     originalTitleTranslit: 'Katà Mârkon',
-    originalTitleMeaning: 'According to Mark (Peter’s interpreter)',
+    originalTitleMeaning: 'According to Mark',
     language: 'greek',
     eraLabel: 'c. 27–30 CE · Written c. 55–68 CE',
     approxYear: 29,
     chapters: 16,
-    primaryLocation: 'Capernaum & Caesarea Philippi',
-    modernLocation: 'Tel Hum / Banias, Northern Israel',
+    primaryLocation: 'Capernaum → Caesarea Philippi → Jerusalem',
+    modernLocation: 'Tell Hum (Capernaum) → Banias → Jerusalem',
     lat: 32.881,
     lon: 35.575,
     waypointKind: 'sea',
@@ -101,12 +101,12 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
       reference: 'Mark 1:15; 10:45',
       language: 'greek',
       originalText:
-        'Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ· μετανοεῖτε καὶ πιστεύετε ἐν τῷ εὐαγγελίῳ. ... ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν.',
+        'Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ· μετανοεῖτε καὶ πιστεύετε ἐν τῷ εὐαγγελίῳ. ... καὶ γὰρ ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν.',
       transliteration:
-        'Peplḗrōtai ho kairòs kaì ḗngiken hē basileía toû theoû; metanoeîte kaì pisteúete en tō̂ euangelíō... ho huiòs toû anthrṓpou ouk ē̂lthen diakonēthē̂nai allà diakonē̂sai kaì doûnai tḕn psychḕn autoû lýtron antì pollō̂n.',
+        'Peplḗrōtai ho kairòs kaì ḗngiken hē basileía toû theoû; metanoeîte kaì pisteúete en tō̂ euangelíō... kaì gàr ho huiòs toû anthrṓpou ouk ē̂lthen diakonēthē̂nai allà diakonē̂sai kaì doûnai tḕn psychḕn autoû lýtron antì pollō̂n.',
       lexemes: [
         {
-          original: 'καιρὸς',
+          original: 'καιρός',
           transliteration: 'kairós',
           literalGloss: 'decisive, appointed turning-point time',
           grammar: 'G2540 · Noun (Nom. Sg.)',
@@ -139,7 +139,7 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
       historicalContext:
         'Early church testimony (Papias, c. 110 CE) links Mark directly to Simon Peter’s preaching in Rome—explaining why Mark translates Aramaic phrases and Jewish customs for Gentile readers facing persecution.',
       esvText:
-        'The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel... For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many.',
+        'The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel. ... For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many.',
     },
     trial: {
       prompt: 'How did Mark’s first-century Greco-Roman audience hear the Greek noun euangélion (εὐαγγέλιον, “gospel”)?',
@@ -161,13 +161,13 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
     towerId: 'tower-zion',
     originalTitle: 'Κατὰ Λουκᾶν',
     originalTitleTranslit: 'Katà Loukân',
-    originalTitleMeaning: 'According to Luke (Companion of Paul)',
+    originalTitleMeaning: 'According to Luke',
     language: 'greek',
     eraLabel: 'c. 4 BCE – 30 CE · Written c. 60–62 CE',
     approxYear: 30,
     chapters: 24,
     primaryLocation: 'Nazareth, Jericho & Emmaus Road',
-    modernLocation: 'Nazareth → Jerusalem Corridor, Israel',
+    modernLocation: 'Nazareth → Jericho → Jerusalem → Emmaus, Israel / West Bank',
     lat: 32.702,
     lon: 35.298,
     waypointKind: 'city',
@@ -183,7 +183,7 @@ export const GOSPELS_BOOKS: BibleBookEntry[] = [
         'Pneûma kyríou ep’ emé, hoû heíneken échrisén me euangelísasthai ptōchoîs... ē̂lthen gàr ho huiòs toû anthrṓpou zētē̂sai kaì sō̂sai tò apolōlós.',
       lexemes: [
         {
-          original: 'ἔχρισέν',
+          original: 'ἔχρισεν',
           transliteration: 'échrisen',
           literalGloss: 'He anointed (origin of Christós / Messiah)',
           grammar: 'G5548 · Aorist Active Ind. (chríō)',

@@ -3,10 +3,10 @@
   "division": "cartography",
   "label": "Regional Towers (5-8) & Sacred Mountains",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T08:48:31.072Z",
-  "durationSeconds": 142.7,
+  "timestamp": "2026-11-28T09:11:52.270Z",
+  "durationSeconds": 248,
   "exitCode": 0,
-  "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Tower of Susa: Use `[Western & Southern Iran]` (Persia/Fars lies south of Western Iran); coords/ESV PASS.\n- Tower of Asia Minor: `(37.9N,31.6E)` lands in Lake Beyşehir, and Syria/Cyprus lie outside Asia Minor; move to land, e.g., Pisidian Antioch `(38.297N,31.189E)`.\n- Tower of the Aegean: PASS\n- Tower of the West: PASS\n- Mountains of Ararat: PASS\n- Mt. Sinai (Horeb): PASS\n- Mt. Nebo: PASS\n- Mt. Tabor: PASS\n- Mt. Carmel: Replace English `[Mount Carmel]` with `[Har HaKarmel]`; exact 546m summit (Rom Carmel) is `(32.729N,35.046E)`.\n- Mt. Hermon: PASS",
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Tower of Susa: PASS\n- Tower of Asia Minor: PASS\n- Tower of the Aegean: PASS\n- Tower of the West: PASS\n- Mountains of Ararat: PASS\n- Mt. Sinai (Horeb): PASS\n- Mt. Nebo: PASS\n- Mt. Tabor: PASS\n- Mt. Carmel: PASS\n- Mt. Hermon: PASS",
   "error": ""
 }

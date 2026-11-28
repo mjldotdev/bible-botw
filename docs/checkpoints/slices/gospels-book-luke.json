@@ -1,0 +1,12 @@
+{
+  "sliceId": "gospels-book-luke",
+  "division": "gospels",
+  "label": "Book: Luke",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:32:06.870Z",
+  "durationSeconds": 77.1,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Greek text (Luke 4:18; 19:10): PASS\n- Title: `Κατὰ Λουκᾶν/Katà Loukân` PASS; move editorial note outside literal gloss quotes: `\"According to Luke\" (Companion of Paul)`.\n- Key: Change `ἔχρισέν=échrisen` to `ἔχρισεν=échrisen` (drop secondary enclitic acute induced by `με` when cited standalone); `τὸ ἀπολωλός=tò apolōlós` PASS.\n- ESV wording: PASS\n- Geography/Route: `32.702N,35.298E` PASS (Nazareth); change route/region to `Nazareth → Jericho → Jerusalem → Emmaus, Israel / West Bank` (Jericho lies in the West Bank, and \"Jerusalem Corridor\" denotes only Jerusalem's western approach).",
+  "error": ""
+}

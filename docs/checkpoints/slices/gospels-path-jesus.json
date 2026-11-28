@@ -1,0 +1,12 @@
+{
+  "sliceId": "gospels-path-jesus",
+  "division": "gospels",
+  "label": "Hero Path: Jesus of Nazareth",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:37:20.961Z",
+  "durationSeconds": 121.1,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Spelling (יֵשׁוּעַ / Ἰησοῦς): PASS\n- Stops 1–2, 7, 10–14: PASS\n- Stop 3: Date `c. 3 BCE – 27 CE` (closes post-Egypt gap, Matt 2:19–23).\n- Stop 4: ESV `Bethany across the Jordan` (John 1:28).\n- Stop 5: ESV `Wilderness of Judea (Quarantal)` (Matt 3:1).\n- Stop 6: ESV `Cana in Galilee` (John 2:1).\n- Stop 8: Visited going north from Judea (John 4:3–5), not Capernaum.\n- Stop 9: Bethsaida Plain `32.896N,35.616E` (`32.825N` is Kursi).\n- Stop 15: Split `Emmaus` (`31.808N,35.11E`) -> `Mount of Olives` (`31.778N,35.246E`).",
+  "error": ""
+}

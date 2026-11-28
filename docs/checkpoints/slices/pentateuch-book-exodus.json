@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-book-exodus",
+  "division": "pentateuch",
+  "label": "Book: Exodus",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:15:01.807Z",
+  "durationSeconds": 97.6,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Book & Title (`שְׁמוֹת` / `Šemôṯ` = \"Names\"): PASS\n- Geography (`Mount Sinai (Horeb)`, `28.539N,33.975E | Sinai Peninsula, Egypt`): PASS (matches traditional Jabal Musa coordinates and the Horeb/Sinai setting of Exod 3:14 and chs. 19–40)\n- Hebrew Text (Exodus 3:14): PASS (exact Masoretic consonants, niqqud, maqqef, and sof pasuq)\n- Key Transliterations (`ʾehyeh ʾăšer ʾehyeh`, `Mōšeh`, `šelāḥanî`): PASS\n- ESV Wording: PASS (exact wording, capitalization, and punctuation)",
+  "error": ""
+}

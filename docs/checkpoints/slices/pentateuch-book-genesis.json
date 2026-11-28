@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-book-genesis",
+  "division": "pentateuch",
+  "label": "Book: Genesis",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:13:24.220Z",
+  "durationSeconds": 91.9,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Hebrew Title & Key: PASS (MT vocalization, bgdkpt spirantization, and transliterations are exact; lexical `תֹּהוּ` vs. contextual post-vocalic `תֹהוּ` in v. 2 is standard)\n- Hebrew Text (Gen 1:1–2): PASS (exact BHS/Leningrad consonants and niqqud, including furtive patach in `וְרוּחַ` and pausal `הַמָּיִם׃`)\n- ESV Wording: PASS (verbatim ESV text and punctuation)\n- Geography & Route: PASS (`30.962N,46.103E` pinpoints Tell el-Muqayyar/Ur in Dhi Qar, Iraq; Dhi Qar → Hebron, West Bank accurately maps the named patriarchal anchors, though the full narrative routes via Haran and closes in Goshen, Egypt)",
+  "error": ""
+}

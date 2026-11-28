@@ -3,10 +3,10 @@
   "division": "pentateuch",
   "label": "Hero Path: Joseph",
   "model": "gemini-4-carbon-high",
-  "timestamp": "2026-11-28T09:04:34.185Z",
-  "durationSeconds": 239,
+  "timestamp": "2026-11-28T09:26:18.141Z",
+  "durationSeconds": 84.6,
   "exitCode": 0,
   "status": "NEEDS_FIXES",
-  "output": "STATUS: NEEDS_FIXES\n- Hebrew (`יוֹסֵף`): PASS\n- ESV Wording: Replace `Memphis & On (Heliopolis)` with `On` (Gen 41:45; Genesis ESV omits Memphis and Heliopolis). Use `land of Goshen` or `Goshen` (Gen 46:28; lowercase `land`).\n- Stops 1, 2, 4 Coords/Dates: PASS\n- Route: Insert `Shechem(32.214N,35.282E,c. 1898 BCE)` between Valley of Hebron and Dothan (Gen 37:14).\n- Stop 3 Coords/Timeline: `29.85N,31.25E` is Memphis (~32 km SW of On). Fix to `On(30.129N,31.308E,c. 1885 BCE)` (note: arrived in Egypt `c. 1898 BCE`, Gen 39:1; married into On `c. 1885 BCE`, Gen 41:45–46).",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew (`יוֹסֵף`): PASS\n- ESV wording: PASS (`Valley of Hebron`, `Shechem`, `Dothan`, `land of Goshen`), except Stop 4 should be `Egypt` (Gen 37:36; 39:1), not `On`.\n- Stops 1–3, 5: PASS\n- Stop 4 (`On`): Fix to `Egypt` (Memphis `29.845N,31.251E` or Avaris `30.787N,31.822E`, c. 1898–1885 BCE); `On` (`30.129N,31.308E`) only appears c. 1885 BCE as Potiphera's city (Gen 41:45), not Joseph's enslavement/prison site.\n- Route end: Add c. 1859 BCE burial trip to `Machpelah` (`31.525N,35.111E`) and return to `Egypt` (Gen 50:13–14).",
   "error": ""
 }

@@ -1,15 +1,8 @@
 # Gemini 4 Carbon (High) Checkpoint Report: pentateuch
 
 - **Verifier Model:** `gemini-4-carbon-high` (Gemini 4 Carbon High)
-- **Verified Slices:** 5
-- **Updated:** 2026-11-28T09:05:31.127Z
-
-## Books: Genesis, Exodus (`pentateuch-b01`)
-- **Status:** `NEEDS_FIXES` (171.9s)
-
-STATUS: NEEDS_FIXES
-- [1] Genesis: In `Key`, change `תֹהוּ וָבֹהוּ=tōhû wāḇōhû` to `תֹהוּ וָבֹהוּ=ṯōhû wāḇōhû` (matching contextual undageshed `ת` after `הָיְתָה` in Gen 1:2 and spirantized `ḇ`/`p̄`/`ṯ` elsewhere) or add standalone dagesh lene: `תֹּהוּ וָבֹהוּ=tōhû wāḇōhû`. Verse Hebrew, ESV wording, and Ur/Hebron geography (`30.962N,46.103E`) PASS.
-- [2] Exodus: PASS (Masoretic Hebrew, Key transliterations, verbatim ESV wording, and traditional Mount Sinai/Jebel Musa coordinates `28.539N,33.975E` in Sinai Peninsula, Egypt are accurate).
+- **Verified Slices:** 8
+- **Updated:** 2026-11-28T09:37:20.962Z
 
 ## Books: Deuteronomy (`pentateuch-b03`)
 - **Status:** `PASS` (233.3s)
@@ -21,32 +14,69 @@ STATUS: PASS
 - Key Transliterations (`šemaʿ`, `ʾeḥāḏ`, `leḇāḇḵā`, `nap̄šeḵā`, `meʾōḏeḵā`): PASS
 - ESV Wording (Deuteronomy 6:4–5): PASS
 
-## Hero Path: Abraham (`pentateuch-path-abraham`)
-- **Status:** `NEEDS_FIXES` (76.1s)
+## Book: Exodus (`pentateuch-book-exodus`)
+- **Status:** `PASS` (97.6s)
+
+STATUS: PASS
+- Book & Title (`שְׁמוֹת` / `Šemôṯ` = "Names"): PASS
+- Geography (`Mount Sinai (Horeb)`, `28.539N,33.975E | Sinai Peninsula, Egypt`): PASS (matches traditional Jabal Musa coordinates and the Horeb/Sinai setting of Exod 3:14 and chs. 19–40)
+- Hebrew Text (Exodus 3:14): PASS (exact Masoretic consonants, niqqud, maqqef, and sof pasuq)
+- Key Transliterations (`ʾehyeh ʾăšer ʾehyeh`, `Mōšeh`, `šelāḥanî`): PASS
+- ESV Wording: PASS (exact wording, capitalization, and punctuation)
+
+## Book: Genesis (`pentateuch-book-genesis`)
+- **Status:** `PASS` (91.9s)
+
+STATUS: PASS
+- Hebrew Title & Key: PASS (MT vocalization, bgdkpt spirantization, and transliterations are exact; lexical `תֹּהוּ` vs. contextual post-vocalic `תֹהוּ` in v. 2 is standard)
+- Hebrew Text (Gen 1:1–2): PASS (exact BHS/Leningrad consonants and niqqud, including furtive patach in `וְרוּחַ` and pausal `הַמָּיִם׃`)
+- ESV Wording: PASS (verbatim ESV text and punctuation)
+- Geography & Route: PASS (`30.962N,46.103E` pinpoints Tell el-Muqayyar/Ur in Dhi Qar, Iraq; Dhi Qar → Hebron, West Bank accurately maps the named patriarchal anchors, though the full narrative routes via Haran and closes in Goshen, Egypt)
+
+## Book: Leviticus (`pentateuch-book-leviticus`)
+- **Status:** `NEEDS_FIXES` (249.5s)
 
 STATUS: NEEDS_FIXES
-- Hebrew (`אַבְרָהָם`): PASS
-- ESV wording: Change 5 to `Egypt` (Gen 12:10) and 8 to `Land of Moriah (Jerusalem)` (Gen 22:2; `Mount Moriah` appears only in 2 Chr 3:1). Others PASS.
-- Coordinates: Fix 4.Bethel to `31.926N,35.238E` (Beitin), 6.Hebron (Mamre) to `31.551N,35.101E` (Ramat el-Khalil), 7.Beersheba to `31.245N,34.841E` (Tel Be'er Sheva). Others PASS.
-- Route: Date 1.Ur earlier (`c. 2095 BCE`, Gen 11:31); insert return stops `Bethel` after 5 (Gen 13:3) and `Beersheba` after 8 (Gen 22:19).
+- Title & Gloss (`וַיִּקְרָא/Wayyiqrāʾ="And He called"`): PASS
+- Leviticus 19:18 Hebrew (MT): PASS
+- Key Transliterations (`weʾāhaḇtā`, `lerēʿăḵā`, `kāmôḵā`): PASS
+- ESV Wording: PASS
+- Geography / Route: Route setting (`Foot of Mount Sinai (Tabernacle)`, `South Sinai, Egypt`) is accurate, but `28.62N,33.92E` lies ~8–10 km NW of the mountain; change to `(28.57N,33.96E | South Sinai, Egypt)` for the Plain of ar-Rahah encampment at the foot of Jebel Musa (or `28.56N,33.98E` at St. Catherine's Monastery).
+
+## Book: Numbers (`pentateuch-book-numbers`)
+- **Status:** `PASS` (237.2s)
+
+STATUS: PASS
+- Hebrew title & key: PASS (`בְּמִדְבַּר`/`Bemiḏbar`, `weyišmereḵā`, `pānāyw`, `šālôm` have exact Masoretic pointing and consistent transliteration).
+- Hebrew text (Numbers 6:24–26): PASS (all 15 words, vocalization, sin/shin dots, and pausal/energic forms like `וִיחֻנֶּךָּ` match WLC/BHS).
+- ESV wording: PASS (verbatim match, including "to shine", casing, and semicolons).
+- Geography & route: PASS (`30.648N,34.422E` pinpoints Tell el-Qudeirat in NE Sinai by the Negev border, the central hub of Numbers; note 6:24–26 itself occurs before leaving Sinai in 10:11).
+
+## Hero Path: Abraham (`pentateuch-path-abraham`)
+- **Status:** `PASS` (105.1s)
+
+STATUS: PASS
+- Hebrew (`אַבְרָהָם`): PASS (exact Masoretic vocalization, Gen 17:5).
+- ESV Wording: PASS (`Ur of the Chaldeans`, `Haran`, `Shechem`, `Bethel`, `Egypt`, `Hebron (Mamre)`, `Beersheba`, `Land of Moriah`, and `Machpelah` match ESV Gen 11–25).
+- Geography & Coordinates: PASS (accurate coordinates for Tell el-Muqayyar, Harran, Tell Balata, Beitin, Avaris/Delta, Ramat el-Khalil, Tel Be'er Sheva, Temple Mount, and Cave of the Patriarchs).
+- Route & Chronology: PASS (follows canonical Gen 11–25 sequence and consistent 2166–1991 BCE chronology; minor detours like Hobah and Gerar reasonably omitted).
 
 ## Hero Path: Joseph (`pentateuch-path-joseph`)
-- **Status:** `NEEDS_FIXES` (239s)
+- **Status:** `NEEDS_FIXES` (84.6s)
 
 STATUS: NEEDS_FIXES
 - Hebrew (`יוֹסֵף`): PASS
-- ESV Wording: Replace `Memphis & On (Heliopolis)` with `On` (Gen 41:45; Genesis ESV omits Memphis and Heliopolis). Use `land of Goshen` or `Goshen` (Gen 46:28; lowercase `land`).
-- Stops 1, 2, 4 Coords/Dates: PASS
-- Route: Insert `Shechem(32.214N,35.282E,c. 1898 BCE)` between Valley of Hebron and Dothan (Gen 37:14).
-- Stop 3 Coords/Timeline: `29.85N,31.25E` is Memphis (~32 km SW of On). Fix to `On(30.129N,31.308E,c. 1885 BCE)` (note: arrived in Egypt `c. 1898 BCE`, Gen 39:1; married into On `c. 1885 BCE`, Gen 41:45–46).
+- ESV wording: PASS (`Valley of Hebron`, `Shechem`, `Dothan`, `land of Goshen`), except Stop 4 should be `Egypt` (Gen 37:36; 39:1), not `On`.
+- Stops 1–3, 5: PASS
+- Stop 4 (`On`): Fix to `Egypt` (Memphis `29.845N,31.251E` or Avaris `30.787N,31.822E`, c. 1898–1885 BCE); `On` (`30.129N,31.308E`) only appears c. 1885 BCE as Potiphera's city (Gen 41:45), not Joseph's enslavement/prison site.
+- Route end: Add c. 1859 BCE burial trip to `Machpelah` (`31.525N,35.111E`) and return to `Egypt` (Gen 50:13–14).
 
 ## Hero Path: Moses & The Exodus (`pentateuch-path-moses`)
-- **Status:** `NEEDS_FIXES` (56.9s)
+- **Status:** `NEEDS_FIXES` (139.8s)
 
 STATUS: NEEDS_FIXES
-- Hebrew (`מֹשֶׁה`): PASS
-- Step 1 ESV wording: Change `Pi-Rameses` to `Raamses` (Exod 1:11) or `Rameses` (Gen 47:11).
-- Step 5 ESV wording: Change `Yam Suph (Sea of Reeds)` to `Red Sea` (Exod 13:18; "Sea of Reeds" is footnote-only in ESV).
-- Other ESV place names: PASS
-- Chronology: Change Step 1 to `c. 1526–1486 BCE` (birth to flight), Step 2 to `c. 1486 BCE`, Step 7 to `c. 1446–1445 BCE`, and Step 8 arrival to `c. 1445 BCE` (Num 10:11; 13:20).
-- Coordinates & route order: PASS
+- Hebrew Spelling (`מֹשֶׁה`): PASS
+- ESV Wording: PASS (`Raamses`, `Rameses`, and `Kadesh-barnea` match ESV).
+- Site Coordinates: PASS
+- Dates (Stops 2, 8): Update Stop 2 to `c. 1486–1446 BCE` and Stop 8 to `c. 1445–1407 BCE` (covers 40th-year return, Num 20:1).
+- Route (Stop 8 -> 9): Direct line crosses Canaan and the Dead Sea; insert `9.Elath & Ezion-geber(29.547N,34.98E,c. 1406 BCE)` (Deut 2:8) before `10.Mount Nebo` for the Edom detour (Num 21:4).

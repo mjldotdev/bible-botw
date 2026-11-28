@@ -1,0 +1,12 @@
+{
+  "sliceId": "gospels-book-john",
+  "division": "gospels",
+  "label": "Book: John",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:35:19.902Z",
+  "durationSeconds": 193,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Greek Title/Etymology: PASS (`Κατὰ Ἰωάννην` / `Katà Iōánnēn` and Hebrew *Yôḥānān* meaning are exact).\n- Greek Text/Key: PASS (exact NA28/SBLGNT diacritics, spelling, and transliterations `ho lógos`, `pròs tòn theón`, `eskḗnōsen`).\n- ESV Wording: PASS (verbatim ESV for 1:1 and 1:14a; optional: `John 1:1, 14a` and `God. ...` since 14b is omitted).\n- Geography/Route: PASS (`32.747N,35.339E` matches traditional Cana at Kafr Kanna; Sychar/Nablus and N–S corridor are accurate, though chs. 2–4 narrative sequence runs Cana→Jerusalem→Sychar→Cana).",
+  "error": ""
+}

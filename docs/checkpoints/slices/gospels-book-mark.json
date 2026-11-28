@@ -1,0 +1,12 @@
+{
+  "sliceId": "gospels-book-mark",
+  "division": "gospels",
+  "label": "Book: Mark",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:30:49.773Z",
+  "durationSeconds": 43.5,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Greek/Spelling: Add `καὶ γὰρ` before `ὁ υἱὸς` in 10:45 to match ESV \"For even\"; fix key accent `καιρός=kairós` (acute on lemma, not grave `καιρὸς`); move `(Peter’s interpreter)` outside `\"According to Mark\"` (Papias gloss, not in Greek title).\n- ESV Wording: PASS on verbatim wording (1:15; 10:45); punctuate ellipsis as `gospel. ... For`.\n- Geography/Route: `32.881N,35.575E` locates Capernaum (`Tell Hum`) only; add `33.249N,35.694E` for Caesarea Philippi (`Banias`, foot of Mt. Hermon/Golan Heights) and Jerusalem (`31.778N,35.235E`) to reflect Mark’s Galilee-to-Jerusalem route (10:45 is en route to Jerusalem).",
+  "error": ""
+}

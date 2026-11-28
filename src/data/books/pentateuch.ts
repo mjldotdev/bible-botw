@@ -173,10 +173,10 @@ export const PENTATEUCH_BOOKS: BibleBookEntry[] = [
     eraLabel: 'Encamped at Mount Sinai (c. 1445 BCE)',
     approxYear: -1445,
     chapters: 27,
-    primaryLocation: 'Foot of Mount Sinai (Tabernacle)',
+    primaryLocation: 'Foot of Mount Sinai (Plain of ar-Rahah)',
     modernLocation: 'South Sinai, Egypt',
-    lat: 28.62,
-    lon: 33.92,
+    lat: 28.57,
+    lon: 33.96,
     waypointKind: 'temple',
     summary:
       'Set entirely at the newly erected Tabernacle at Sinai, Leviticus answers the urgent question: how can a mortal, flawed people live safely in the blazing presence of a holy God? Through atonement, sacred rhythms, and neighbor-love.',

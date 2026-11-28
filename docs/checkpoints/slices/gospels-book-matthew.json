@@ -1,0 +1,12 @@
+{
+  "sliceId": "gospels-book-matthew",
+  "division": "gospels",
+  "label": "Book: Matthew",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:30:06.290Z",
+  "durationSeconds": 88.4,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Title: PASS (`Κατὰ Μαθθαῖον` / `Katà Maththaîon` matches NA28; Heb. *Mattityāhû* = \"Gift of YHWH\").\n- Greek Text: PASS (exact NA28 Matt 5:3, 17 spelling, breathings, accents, and punctuation).\n- Key: `πτωχοὶ=ptōchoí` -> `πτωχοί=ptōchoí` (isolated form takes acute, not contextual grave; or `πτωχοὶ=ptōchoì` to match the clause token).\n- ESV Wording: `heaven... Do` -> `heaven. ... Do` (verbatim ESV wording, but restore v. 3's final period to match ESV and `οὐρανῶν. ...`).\n- Geography: PASS (`32.881N,35.556E` accurately locates the Mount of Beatitudes on NW Lake Kinneret).",
+  "error": ""
+}

@@ -9,22 +9,29 @@ export interface DivisionAuditStatus {
 
 export const CARBON_AUDIT_SUMMARY = {
   model: 'Gemini 4 Carbon (High)',
-  totalSlicesAudited: 6,
-  totalPassed: 2,
+  totalSlicesAudited: 15,
+  totalPassed: 8,
   divisions: [
-    {
-      division: 'cartography',
-      totalVerified: 2,
-      passed: 1,
-      needsFixes: 1,
-      lastUpdated: '2026-11-28T08:55:25.711Z',
-    },
-    {
-      division: 'pentateuch',
-      totalVerified: 4,
-      passed: 1,
-      needsFixes: 3,
-      lastUpdated: '2026-11-28T09:05:30.000Z',
-    },
-  ] as DivisionAuditStatus[],
+  {
+    "division": "cartography",
+    "totalVerified": 2,
+    "passed": 2,
+    "needsFixes": 0,
+    "lastUpdated": "2026-11-28T09:11:52.270Z"
+  },
+  {
+    "division": "gospels",
+    "totalVerified": 5,
+    "passed": 1,
+    "needsFixes": 4,
+    "lastUpdated": "2026-11-28T09:37:20.961Z"
+  },
+  {
+    "division": "pentateuch",
+    "totalVerified": 8,
+    "passed": 5,
+    "needsFixes": 3,
+    "lastUpdated": "2026-11-28T09:28:37.924Z"
+  }
+] as DivisionAuditStatus[],
 };

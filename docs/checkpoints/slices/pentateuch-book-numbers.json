@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-book-numbers",
+  "division": "pentateuch",
+  "label": "Book: Numbers",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:23:08.468Z",
+  "durationSeconds": 237.2,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Hebrew title & key: PASS (`בְּמִדְבַּר`/`Bemiḏbar`, `weyišmereḵā`, `pānāyw`, `šālôm` have exact Masoretic pointing and consistent transliteration).\n- Hebrew text (Numbers 6:24–26): PASS (all 15 words, vocalization, sin/shin dots, and pausal/energic forms like `וִיחֻנֶּךָּ` match WLC/BHS).\n- ESV wording: PASS (verbatim match, including \"to shine\", casing, and semicolons).\n- Geography & route: PASS (`30.648N,34.422E` pinpoints Tell el-Qudeirat in NE Sinai by the Negev border, the central hub of Numbers; note 6:24–26 itself occurs before leaving Sinai in 10:11).",
+  "error": ""
+}
