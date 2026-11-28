@@ -50,7 +50,7 @@ export const PENTATEUCH_BOOKS: BibleBookEntry[] = [
           meaning: 'In the Qal stem throughout the Hebrew Bible, only God is ever the subject of bārāʾ—signaling effortless, sovereign bringing-into-being and functional ordering.',
         },
         {
-          original: 'תֹהוּ וָבֹהוּ',
+          original: 'תֹּהוּ וָבֹהוּ',
           transliteration: 'tōhû wāḇōhû',
           literalGloss: 'wild waste and emptiness',
           grammar: 'H8414 + H922 · Rhyming hendiadys',

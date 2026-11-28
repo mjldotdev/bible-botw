@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-path-joseph",
+  "division": "pentateuch",
+  "label": "Hero Path: Joseph",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:04:34.185Z",
+  "durationSeconds": 239,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew (`יוֹסֵף`): PASS\n- ESV Wording: Replace `Memphis & On (Heliopolis)` with `On` (Gen 41:45; Genesis ESV omits Memphis and Heliopolis). Use `land of Goshen` or `Goshen` (Gen 46:28; lowercase `land`).\n- Stops 1, 2, 4 Coords/Dates: PASS\n- Route: Insert `Shechem(32.214N,35.282E,c. 1898 BCE)` between Valley of Hebron and Dothan (Gen 37:14).\n- Stop 3 Coords/Timeline: `29.85N,31.25E` is Memphis (~32 km SW of On). Fix to `On(30.129N,31.308E,c. 1885 BCE)` (note: arrived in Egypt `c. 1898 BCE`, Gen 39:1; married into On `c. 1885 BCE`, Gen 41:45–46).",
+  "error": ""
+}

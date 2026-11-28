@@ -1,15 +1,14 @@
-# Verification Report: checkpoint-1 — Pentateuch (Books 1-5), Original-First Engine & Patriarch/Exodus Paths
+# Verification Report: cp-00-cartography — Cartography, Regional Towers & Sacred Mountains
 
 - **Verifier Model:** `gemini-4-carbon-high` (Gemini 4 Carbon High)
-- **Timestamp:** 2026-11-28T07:27:42.463Z
-- **Audited Files:**
-- /home/mjldotdev/Work/playground/bible-botw/src/components/ScriptureDrawer.tsx
-- /home/mjldotdev/Work/playground/bible-botw/src/data/books/pentateuch.ts
-- /home/mjldotdev/Work/playground/bible-botw/src/data/paths/pentateuchPaths.ts
+- **Scope:** Atlas Core
+- **Timestamp:** 2026-11-28T08:25:47.541Z
+- **Duration:** 243.5s
+- **Exit Code:** 3
 
 ---
 
-(No stdout captured)
+(No stdout)
 
 
 ### Stderr

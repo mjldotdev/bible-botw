@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-b03",
+  "division": "pentateuch",
+  "label": "Books: Deuteronomy",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T08:59:19.014Z",
+  "durationSeconds": 233.3,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Book & Title (`דְּבָרִים` / `Deḇārîm` = \"Words\"): PASS\n- Geography & Coordinates (Mount Nebo & Plains of Moab; `31.768N,35.725E` | Madaba Governorate, Jordan): PASS\n- Hebrew Text (Deuteronomy 6:4–5): PASS\n- Key Transliterations (`šemaʿ`, `ʾeḥāḏ`, `leḇāḇḵā`, `nap̄šeḵā`, `meʾōḏeḵā`): PASS\n- ESV Wording (Deuteronomy 6:4–5): PASS",
+  "error": ""
+}

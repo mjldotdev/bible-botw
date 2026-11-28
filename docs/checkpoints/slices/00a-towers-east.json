@@ -1,0 +1,12 @@
+{
+  "sliceId": "00a-towers-east",
+  "division": "cartography",
+  "label": "Regional Towers (1-4)",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T08:36:06.123Z",
+  "durationSeconds": 90.3,
+  "exitCode": 0,
+  "status": "PASS",
+  "output": "STATUS: PASS\n- Tower of the Two Rivers: PASS\n- Tower of the Wilderness: PASS\n- Tower of Zion: PASS\n- Tower of Galilee: PASS",
+  "error": ""
+}

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { DIVISION_META } from '../data';
+import { CARBON_AUDIT_SUMMARY } from '../data/checkpointLedger';
 import { REGIONAL_TOWERS } from '../data/geography';
 import type { BibleBookEntry, CanonDivision, HeroPath, PlayerProgress, StampType } from '../types/bible';
 import { CheckOrbIcon, HerosPathIcon, StampPinIcon, TowerIcon } from './Icons';
@@ -454,6 +455,30 @@ export const JournalView: React.FC<JournalViewProps> = ({
               ))}
             </div>
           )}
+        </section>
+
+        <section className="division-section">
+          <h2 className="division-heading">
+            <span>Scholarship Verification Ledger ({CARBON_AUDIT_SUMMARY.model})</span>
+            <span style={{ fontSize: '0.8rem', fontFamily: 'var(--font-ui)', color: 'var(--emerald-path)', fontWeight: 500 }}>
+              {CARBON_AUDIT_SUMMARY.totalPassed}/{CARBON_AUDIT_SUMMARY.totalSlicesAudited} Verified Slices PASS
+            </span>
+          </h2>
+          <p className="prose-reading" style={{ fontSize: '0.96rem', color: 'var(--ink-sand)', marginBottom: 12 }}>
+            Each canonical division, original Hebrew/Aramaic/Koine Greek passage, ESV rendering, and Hero&apos;s Path coordinate set is audited independently by {CARBON_AUDIT_SUMMARY.model}. Full audit reports are saved in <code>docs/checkpoints/</code>.
+          </p>
+          <div className="books-grid">
+            {CARBON_AUDIT_SUMMARY.divisions.map((row) => (
+              <div key={row.division} className={`book-row-btn ${row.needsFixes === 0 && row.passed > 0 ? 'illuminated' : ''}`}>
+                <strong style={{ fontFamily: 'var(--font-display)', fontSize: '0.96rem', color: 'var(--ink-parchment)', textTransform: 'capitalize' }}>
+                  {row.division.replace('-', ' & ')}
+                </strong>
+                <div style={{ fontSize: '0.82rem', color: row.needsFixes === 0 ? 'var(--emerald-path)' : 'var(--amber-covenant)' }} className="tabular-nums">
+                  {row.passed}/{row.totalVerified} PASS {row.needsFixes > 0 ? `· ${row.needsFixes} refined` : ''}
+                </div>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="division-section">

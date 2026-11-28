@@ -1,0 +1,12 @@
+{
+  "sliceId": "pentateuch-path-abraham",
+  "division": "pentateuch",
+  "label": "Hero Path: Abraham",
+  "model": "gemini-4-carbon-high",
+  "timestamp": "2026-11-28T09:00:35.162Z",
+  "durationSeconds": 76.1,
+  "exitCode": 0,
+  "status": "NEEDS_FIXES",
+  "output": "STATUS: NEEDS_FIXES\n- Hebrew (`אַבְרָהָם`): PASS\n- ESV wording: Change 5 to `Egypt` (Gen 12:10) and 8 to `Land of Moriah (Jerusalem)` (Gen 22:2; `Mount Moriah` appears only in 2 Chr 3:1). Others PASS.\n- Coordinates: Fix 4.Bethel to `31.926N,35.238E` (Beitin), 6.Hebron (Mamre) to `31.551N,35.101E` (Ramat el-Khalil), 7.Beersheba to `31.245N,34.841E` (Tel Be'er Sheva). Others PASS.\n- Route: Date 1.Ur earlier (`c. 2095 BCE`, Gen 11:31); insert return stops `Bethel` after 5 (Gen 13:3) and `Beersheba` after 8 (Gen 22:19).",
+  "error": ""
+}

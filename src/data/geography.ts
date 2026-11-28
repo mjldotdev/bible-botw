@@ -95,7 +95,7 @@ export const REGIONAL_TOWERS: RegionalTower[] = [
     id: 'tower-persia',
     name: 'Tower of Susa',
     ancientRegion: 'Persia, Elam & Media',
-    modernRegions: 'Western Iran',
+    modernRegions: 'Western & Southern Iran',
     division: 'major-prophets',
     lat: 32.19,
     lon: 48.25,
@@ -106,14 +106,14 @@ export const REGIONAL_TOWERS: RegionalTower[] = [
   {
     id: 'tower-anatolia',
     name: 'Tower of Asia Minor',
-    ancientRegion: 'Galatia, Asia, Cilicia & Syria',
-    modernRegions: 'Turkey, Cyprus, Northern Syria',
+    ancientRegion: 'Galatia, Asia & Cilicia',
+    modernRegions: 'Turkey',
     division: 'acts-paul',
-    lat: 37.9,
-    lon: 31.6,
+    lat: 38.297,
+    lon: 31.189,
     radiusDeg: 6.4,
     bookRangeLabel: 'Acts · Galatians · Ephesians · Colossians · 1–2 Peter',
-    description: 'Maps Antioch, Tarsus, Pisidian Antioch, Iconium, Lystra, Ephesus, and the churches of Asia.',
+    description: 'Rises over Pisidian Antioch to map Tarsus, Iconium, Lystra, Ephesus, and the churches of Asia Minor.',
   },
   {
     id: 'tower-aegean',
@@ -130,14 +130,14 @@ export const REGIONAL_TOWERS: RegionalTower[] = [
   {
     id: 'tower-rome',
     name: 'Tower of the West',
-    ancientRegion: 'Italy, Sicily & Malta',
+    ancientRegion: 'Italy, Syracuse & Malta',
     modernRegions: 'Italy & Malta',
     division: 'acts-paul',
-    lat: 40.4,
-    lon: 14.3,
+    lat: 40.822,
+    lon: 14.122,
     radiusDeg: 5.4,
     bookRangeLabel: 'Romans · Acts 27–28 · Philemon · 2 Timothy · Hebrews',
-    description: 'Charts the storm-tossed sea lane through Crete and Malta to Puteoli and the imperial capital of Rome.',
+    description: 'Anchored at the harbor of Puteoli, charting the sea lane through Crete, Malta, and Syracuse to imperial Rome.',
   },
 ];
 
@@ -377,10 +377,10 @@ export const MODERN_CITIES: ModernCityMarker[] = [
 ];
 
 export const SACRED_MOUNTAINS: MountainPeak[] = [
+  { name: 'Mountains of Ararat', modernName: 'Ağrı Dağı', elevationM: 5137, lat: 39.702, lon: 44.299, minZoom: 1.3 },
   { name: 'Mt. Sinai (Horeb)', modernName: 'Jebel Musa', elevationM: 2285, lat: 28.539, lon: 33.975, minZoom: 1.8 },
-  { name: 'Mt. Hermon', modernName: 'Jabal al-Shaykh', elevationM: 2814, lat: 33.416, lon: 35.857, minZoom: 2.3 },
-  { name: 'Mt. Carmel', modernName: 'Mount Carmel', elevationM: 546, lat: 32.735, lon: 35.044, minZoom: 2.8 },
-  { name: 'Mt. Nebo', modernName: 'Jabal Neba', elevationM: 817, lat: 31.768, lon: 35.725, minZoom: 3.1 },
-  { name: 'Mt. Ararat', modernName: 'Ağrı Dağı', elevationM: 5137, lat: 39.702, lon: 44.299, minZoom: 1.3 },
+  { name: 'Mt. Nebo', modernName: 'Jabal Neba (Siyagha)', elevationM: 710, lat: 31.768, lon: 35.725, minZoom: 3.1 },
   { name: 'Mt. Tabor', modernName: 'Har Tavor', elevationM: 575, lat: 32.687, lon: 35.39, minZoom: 3.3 },
+  { name: 'Mt. Carmel', modernName: 'Har HaKarmel (Rom Carmel)', elevationM: 546, lat: 32.729, lon: 35.046, minZoom: 2.8 },
+  { name: 'Mt. Hermon', modernName: 'Jabal al-Shaykh', elevationM: 2814, lat: 33.416, lon: 35.857, minZoom: 2.3 },
 ];
